@@ -1,0 +1,9 @@
+region,future_cash_inflows,future_production_costs,future_development_costs,future_income_taxes,undiscounted_net,discount_10pct,standardized_measure,source
+U.S.,169215,-76479,-14702,-14732,63302,-21371,41931,"Chevron 2025 10-K Table VI, at 31 Dec 2025, $m https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
+Other Americas,51576,-14341,-8301,-7983,20951,-6722,14229,same
+Africa,31211,-18366,-3303,-5187,4355,-973,3382,same
+Asia,55752,-13968,-2278,-23444,16062,-7374,8688,same
+Australia,81208,-11588,-6639,-24437,38544,-14357,24187,same
+Europe,2430,-1121,-502,-339,468,-141,327,same
+TCO,47004,-13942,-995,-9620,22447,-5596,16851,same
+Other affiliates,5814,-584,-81,-1802,3347,-1120,2227,same

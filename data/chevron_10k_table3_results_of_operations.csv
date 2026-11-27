@@ -1,0 +1,15 @@
+year,region,revenue,production_expenses,taxes_other_than_income,dd_and_a,pre_tax,income_tax,source
+2025,U.S.,26085,6983,1452,9324,8214,1825,Chevron 10-K FY2025 Table III https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm
+2025,Other Americas,5310,828,52,2339,1502,480,same
+2025,Africa,4303,1464,190,1206,1046,305,same
+2025,Asia,5205,1058,20,1206,2933,1641,same
+2025,Australia,8600,523,211,2195,5494,1816,same
+2025,Europe,284,79,3,145,-35,52,same
+2025,TCO (affiliate),8362,636,1378,4621,1772,535,same
+2024,U.S.,24700,5472,1445,7231,10174,2238,same
+2024,Other Americas,3909,928,67,981,3291,954,same
+2024,Africa,5849,1662,165,1616,2475,1240,same
+2024,Asia,5477,939,24,1236,3120,1684,same
+2024,Australia,10093,540,209,2547,6652,2010,same
+2024,Europe,319,74,3,103,126,95,same
+2024,TCO (affiliate),7240,696,1117,1222,4120,1238,same

@@ -1,0 +1,7 @@
+ticker,beta_60m,beta_since_2011,months_60m,source
+CVX,0.477,0.938,60,Seeking Alpha month-end total-return closes vs SPY to Oct 2026
+XOM,0.165,0.774,60,same
+COP,0.172,0.942,60,same
+SHEL,0.157,0.157,57,same; SHEL history only from Jan 2022 so both windows are 57 months
+TTE,0.173,0.720,60,same
+BP,0.172,0.710,60,same

@@ -1,0 +1,43 @@
+company,series,what_it_includes,quarter,realised_usd_bbl,volume_kbd,source
+ConocoPhillips,Alaska crude,crude only,2024Q1,83.59,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000023/cop-20240331.htm
+ConocoPhillips,Alaska crude,crude only,2023Q1,82.22,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000023/cop-20240331.htm
+ConocoPhillips,EMENA crude,crude only,2024Q1,84.83,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000023/cop-20240331.htm
+ConocoPhillips,EMENA crude,crude only,2023Q1,83.52,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000023/cop-20240331.htm
+ConocoPhillips,Asia Pacific crude,crude only,2024Q1,85.05,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000023/cop-20240331.htm
+ConocoPhillips,Asia Pacific crude,crude only,2023Q1,83.50,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000023/cop-20240331.htm
+ConocoPhillips,Alaska crude,crude only,2024Q2,86.44,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000037/cop-20240630.htm
+ConocoPhillips,Alaska crude,crude only,2023Q2,76.09,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000037/cop-20240630.htm
+ConocoPhillips,EMENA crude,crude only,2024Q2,84.62,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000037/cop-20240630.htm
+ConocoPhillips,EMENA crude,crude only,2023Q2,79.64,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000037/cop-20240630.htm
+ConocoPhillips,Asia Pacific crude,crude only,2024Q2,86.47,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000037/cop-20240630.htm
+ConocoPhillips,Asia Pacific crude,crude only,2023Q2,78.64,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000037/cop-20240630.htm
+ConocoPhillips,Alaska crude,crude only,2024Q3,81.32,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000052/cop-20240930.htm
+ConocoPhillips,Alaska crude,crude only,2023Q3,86.98,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000052/cop-20240930.htm
+ConocoPhillips,EMENA crude,crude only,2024Q3,80.88,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000052/cop-20240930.htm
+ConocoPhillips,EMENA crude,crude only,2023Q3,87.45,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000052/cop-20240930.htm
+ConocoPhillips,Asia Pacific crude,crude only,2024Q3,80.84,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000052/cop-20240930.htm
+ConocoPhillips,Asia Pacific crude,crude only,2023Q3,89.10,,https://www.sec.gov/Archives/edgar/data/1163165/000116316524000052/cop-20240930.htm
+ExxonMobil,non-US crude,crude (XOM label),2024Q3,73.07,,https://www.sec.gov/Archives/edgar/data/34088/000003408825000006/f8k4q24992.htm
+ExxonMobil,non-US crude,crude (XOM label),2024Q2,77.60,,https://www.sec.gov/Archives/edgar/data/34088/000003408825000006/f8k4q24992.htm
+ExxonMobil,non-US crude,crude (XOM label),2024Q1,72.00,,https://www.sec.gov/Archives/edgar/data/34088/000003408825000006/f8k4q24992.htm
+ExxonMobil,non-US crude,crude (XOM label),2023Q3,77.48,,https://www.sec.gov/Archives/edgar/data/34088/000003408824000007/f8k4q23992.htm
+ExxonMobil,non-US crude,crude (XOM label),2023Q2,70.08,,https://www.sec.gov/Archives/edgar/data/34088/000003408824000007/f8k4q23992.htm
+ExxonMobil,non-US crude,crude (XOM label),2023Q1,67.93,,https://www.sec.gov/Archives/edgar/data/34088/000003408824000007/f8k4q23992.htm
+BP,Europe liquids,"crude, condensate and NGLs",2024Q1,85.0,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/a31032024bp6kq1.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2024Q1,79.83,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/a31032024bp6kq1.htm
+BP,Europe liquids,"crude, condensate and NGLs",2023Q1,79.26,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/a31032024bp6kq1.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2023Q1,82.55,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/a31032024bp6kq1.htm
+BP,Europe liquids,"crude, condensate and NGLs",2024Q2,80.55,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/bp-20240630.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2024Q2,83.58,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/bp-20240630.htm
+BP,Europe liquids,"crude, condensate and NGLs",2023Q2,75.14,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/bp-20240630.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2023Q2,79.35,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/bp-20240630.htm
+BP,Europe liquids,"crude, condensate and NGLs",2024Q3,75.45,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000028/a30092024bp6kq3.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2024Q3,80.79,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000028/a30092024bp6kq3.htm
+BP,Europe liquids,"crude, condensate and NGLs",2023Q3,90.76,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000028/a30092024bp6kq3.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2023Q3,78.34,,https://www.sec.gov/Archives/edgar/data/313807/000031380724000028/a30092024bp6kq3.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2024Q1,78.9,,https://www.sec.gov/Archives/edgar/data/879764/000110465924052322/tm2412491d3_ex99-1.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2023Q1,73.4,,https://www.sec.gov/Archives/edgar/data/879764/000110465924052322/tm2412491d3_ex99-1.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2024Q2,81.0,,https://www.sec.gov/Archives/edgar/data/879764/000110465924082449/tot-20240630xex99d1.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2023Q2,72.0,,https://www.sec.gov/Archives/edgar/data/879764/000110465924082449/tot-20240630xex99d1.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2024Q3,77.0,,https://www.sec.gov/Archives/edgar/data/879764/000110465924112845/tm2426879d2_ex99-1.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2023Q3,78.9,,https://www.sec.gov/Archives/edgar/data/879764/000110465924112845/tm2426879d2_ex99-1.htm

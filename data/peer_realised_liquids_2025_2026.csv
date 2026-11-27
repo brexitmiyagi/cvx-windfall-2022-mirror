@@ -1,0 +1,17 @@
+company,series,period,realised_usd_bbl,source
+ConocoPhillips,EMENA crude oil (consolidated),9M2025,70.76,COP Q3 2026 10-Q segment table https://www.sec.gov/Archives/edgar/data/1163165/000116316526000045/cop-20260930.htm
+ConocoPhillips,EMENA crude oil (consolidated),9M2026,93.33,same
+ConocoPhillips,Alaska crude oil,9M2025,73.50,same
+ConocoPhillips,Alaska crude oil,9M2026,95.17,same
+ConocoPhillips,Asia Pacific crude oil (consolidated),9M2025,72.51,same
+ConocoPhillips,Asia Pacific crude oil (consolidated),9M2026,94.61,same
+BP,Europe liquids,9M2025,69.81,BP Q3 2026 6-K realizations table https://www.sec.gov/Archives/edgar/data/313807/000031380726000018/a30092026bp6kq3.htm
+BP,Europe liquids,9M2026,94.59,same
+BP,Rest of World liquids,9M2025,70.36,same
+BP,Rest of World liquids,9M2026,84.26,same
+TotalEnergies,average liquids price (consolidated subsidiaries),9M2025,67.9,TTE Q3 2026 results https://www.sec.gov/Archives/edgar/data/879764/000110465926119833/tm2628392d1_ex99-1.htm
+TotalEnergies,average liquids price (consolidated subsidiaries),9M2026,83.9,same
+ExxonMobil,non-US crude,4Q2025,57.46,XOM Q3 2026 earnings supplement https://www.sec.gov/Archives/edgar/data/2115436/000211543626000018/livef8k3q26992.htm
+ExxonMobil,non-US crude,1Q2026,69.98,same
+ExxonMobil,non-US crude,2Q2026,92.42,same
+ExxonMobil,non-US crude,3Q2026,84.03,same

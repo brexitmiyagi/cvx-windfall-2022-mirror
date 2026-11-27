@@ -1,0 +1,67 @@
+ticker,year,cffo_musd,source
+CVX,2015,19456,XBRL companyfacts
+CVX,2016,12690,XBRL companyfacts
+CVX,2017,20338,XBRL companyfacts
+CVX,2018,30618,XBRL companyfacts
+CVX,2019,27314,XBRL companyfacts
+CVX,2020,10577,XBRL companyfacts
+CVX,2021,29187,XBRL companyfacts
+CVX,2022,49602,XBRL companyfacts
+CVX,2023,35609,XBRL companyfacts
+CVX,2024,31492,XBRL companyfacts
+CVX,2025,33939,XBRL companyfacts
+XOM,2015,30344,XBRL companyfacts
+XOM,2016,22082,XBRL companyfacts
+XOM,2017,30066,XBRL companyfacts
+XOM,2018,36014,XBRL companyfacts
+XOM,2019,29716,XBRL companyfacts
+XOM,2020,14668,XBRL companyfacts
+XOM,2021,48129,XBRL companyfacts
+XOM,2022,76797,XBRL companyfacts
+XOM,2023,55369,XBRL companyfacts
+XOM,2024,55022,XBRL companyfacts
+XOM,2025,51970,XBRL companyfacts
+COP,2015,7572,XBRL companyfacts
+COP,2016,4403,XBRL companyfacts
+COP,2017,7077,XBRL companyfacts
+COP,2018,12934,XBRL companyfacts
+COP,2019,11104,XBRL companyfacts
+COP,2020,4802,XBRL companyfacts
+COP,2021,16996,XBRL companyfacts
+COP,2022,28314,XBRL companyfacts
+COP,2023,19965,COP 10-K FY2025 text (0001163165-26-000009) for capex
+COP,2024,20124,COP 10-K FY2025 text (0001163165-26-000009) for capex
+COP,2025,19796,COP 10-K FY2025 text (0001163165-26-000009) for capex
+SHEL,2015,29810,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+SHEL,2016,20615,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+SHEL,2017,35650,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+SHEL,2018,53085,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+SHEL,2019,42178,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+SHEL,2020,34105,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+SHEL,2021,45104,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+SHEL,2022,68414,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+SHEL,2023,54191,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+SHEL,2024,54687,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+SHEL,2025,42863,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2015,19946,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2016,16521,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2017,22319,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2018,24703,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2019,24685,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2020,14803,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2021,30410,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2022,47367,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2023,40679,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2024,30854,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+TTE,2025,27343,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2015,19133,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2016,10691,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2017,18931,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2018,22873,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2019,25770,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2020,12162,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2021,23612,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2022,40932,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2023,32039,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2024,27297,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)
+BP,2025,24493,XBRL companyfacts ifrs-full CashFlowsFromUsedInOperatingActivities (20-F)

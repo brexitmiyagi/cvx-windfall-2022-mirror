@@ -1,0 +1,25 @@
+item,period,musd,source
+tco_loan_principal_balance,2022-12-31,4500,https://www.sec.gov/Archives/edgar/data/93410/000009341023000009/cvx-20221231.htm (Note: Investments and Advances)
+tco_loan_principal_balance,2023-12-31,4500,https://www.sec.gov/Archives/edgar/data/93410/000009341024000013/cvx-20231231.htm
+tco_loan_principal_balance,2024-12-31,4500,https://www.sec.gov/Archives/edgar/data/93410/000009341025000009/cvx-20241231.htm
+tco_loan_principal_balance,2025-12-31,3500,https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm
+net_repayment_of_loans_by_equity_affiliates,FY2025,778,"2025 10-K MD&A: inflow of $778 million mainly due to a loan repayment from TCO"
+net_repayment_of_loans_by_equity_affiliates,9M2026,1971,"Q3 2026 10-Q cash flow statement; MD&A: mainly due to loan repayments from TCO https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/cvx-20260930.htm"
+gross_repayment_of_loans_by_equity_affiliates,9M2026,2064,Q3 2026 10-Q Note 3
+gross_borrowing_of_loans_by_equity_affiliates,9M2026,93,Q3 2026 10-Q Note 3
+distributions_from_equity_affiliates,FY2023,4246,2025 10-K Note 3
+distributions_from_equity_affiliates,FY2024,4230,2025 10-K Note 3
+distributions_from_equity_affiliates,FY2025,5282,2025 10-K Note 3
+distributions_from_equity_affiliates,9M2026,5764,Q3 2026 10-Q Note 3
+income_from_equity_affiliates,FY2023,5131,2025 10-K Note 3
+income_from_equity_affiliates,FY2024,4596,2025 10-K Note 3
+income_from_equity_affiliates,FY2025,3000,2025 10-K Note 3
+income_from_equity_affiliates,9M2026,4967,Q3 2026 10-Q Note 3
+tco_equity_in_earnings,FY2023,3375,2025 10-K Note 15
+tco_equity_in_earnings,FY2024,3033,2025 10-K Note 15
+tco_equity_in_earnings,FY2025,1556,2025 10-K Note 15
+tco_loan_repayment_received,2025Q3,1000,"Chevron 3Q25 call transcript (31 Oct 2025): first loan repayment from TCO of $1 billion https://chevroncorp.gcs-web.com/static-files/e61c72a3-e5bd-4849-963f-9f09729b2316"
+tco_loan_repayment_received,2026Q1,1000,"Chevron 1Q26 release (8-K ex 99.1): $1 billion loan repayment from TCO https://www.sec.gov/Archives/edgar/data/93410/000009341026000110/a03312026ex9918-k.htm"
+tco_loan_repayment_received,2026Q3,1000,"Chevron 3Q26 release (8-K ex 99.1): $1 billion loan repayment from TCO https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm"
+tco_loan_repayment_guidance,FY2026,2000,"Chevron 4Q25 call slides (30 Jan 2026), slide 15: loan repayments of $2 billion from TCO expected in 2026, $1 billion in Q1 and Q3; recorded in investing https://chevroncorp.gcs-web.com/static-files/e343663d-4660-404a-b99c-86c33b543bd7"
+chevron_adjusted_fcf,9M2026,33803,"Chevron 3Q26 release: adjusted free cash flow includes net repayment of loans by equity affiliates"

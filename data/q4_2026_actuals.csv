@@ -1,0 +1,14 @@
+company,series,reported_q4_2026,source
+ConocoPhillips,Alaska crude,,
+ConocoPhillips,EMENA crude,,
+ConocoPhillips,Asia Pacific crude,,
+BP,Europe liquids,,
+BP,Rest of World liquids,,
+TotalEnergies,average liquids (consolidated),,
+ExxonMobil,non-US crude,,
+Equinor,E&P Norway liquids,,
+Equinor,E&P International liquids,,
+Chevron,international liquids,,
+Chevron,q4_adjusted_eps,,
+benchmark,q4_front_month_actual,,"Seeking Alpha CO1:COM weekday closes Oct-Dec 2026, averaged"
+benchmark,q4_eia_brent_spot_actual,,"EIA Brent spot daily, Oct-Dec 2026, averaged"

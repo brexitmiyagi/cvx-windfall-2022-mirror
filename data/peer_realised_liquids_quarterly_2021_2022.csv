@@ -1,0 +1,49 @@
+company,series,what_it_includes,quarter,realised_usd_bbl,volume_kbd,source
+Chevron,international liquids,"crude, condensate and NGLs",2021Q1,55.62,1024,https://www.sec.gov/Archives/edgar/data/93410/000009341022000026/cvx-20220331.htm
+Chevron,international liquids,"crude, condensate and NGLs",2021Q2,62.12,990,https://www.sec.gov/Archives/edgar/data/93410/000009341022000066/cvx-20220630.htm
+Chevron,international liquids,"crude, condensate and NGLs",2021Q3,67.92,915,https://www.sec.gov/Archives/edgar/data/93410/000009341022000075/cvx-20220930.htm
+Chevron,international liquids,"crude, condensate and NGLs",2022Q1,93.31,856,https://www.sec.gov/Archives/edgar/data/93410/000009341022000026/cvx-20220331.htm
+Chevron,international liquids,"crude, condensate and NGLs",2022Q2,102.3,799,https://www.sec.gov/Archives/edgar/data/93410/000009341022000066/cvx-20220630.htm
+Chevron,international liquids,"crude, condensate and NGLs",2022Q3,89.14,816,https://www.sec.gov/Archives/edgar/data/93410/000009341022000075/cvx-20220930.htm
+ConocoPhillips,Alaska crude,crude only,2021Q1,59.56,190,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000006/cop-20220331.htm
+ConocoPhillips,Alaska crude,crude only,2021Q2,67.87,184,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000013/cop-20220630.htm
+ConocoPhillips,Alaska crude,crude only,2021Q3,72.55,163,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000017/cop-20220930.htm
+ConocoPhillips,Alaska crude,crude only,2022Q1,95.54,182,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000006/cop-20220331.htm
+ConocoPhillips,Alaska crude,crude only,2022Q2,114.77,177,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000013/cop-20220630.htm
+ConocoPhillips,Alaska crude,crude only,2022Q3,103.9,171,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000017/cop-20220930.htm
+ConocoPhillips,EMENA crude,crude only,2021Q1,57.75,116,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000006/cop-20220331.htm
+ConocoPhillips,EMENA crude,crude only,2021Q2,66.34,120,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000013/cop-20220630.htm
+ConocoPhillips,EMENA crude,crude only,2021Q3,72.43,117,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000017/cop-20220930.htm
+ConocoPhillips,EMENA crude,crude only,2022Q1,94.68,113,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000006/cop-20220331.htm
+ConocoPhillips,EMENA crude,crude only,2022Q2,115.61,90,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000013/cop-20220630.htm
+ConocoPhillips,EMENA crude,crude only,2022Q3,102.7,107,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000017/cop-20220930.htm
+ConocoPhillips,Asia Pacific crude,crude only,2021Q1,60.36,71,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000006/cop-20220331.htm
+ConocoPhillips,Asia Pacific crude,crude only,2021Q2,67.72,69,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000013/cop-20220630.htm
+ConocoPhillips,Asia Pacific crude,crude only,2021Q3,74.66,57,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000017/cop-20220930.htm
+ConocoPhillips,Asia Pacific crude,crude only,2022Q1,104.84,64,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000006/cop-20220331.htm
+ConocoPhillips,Asia Pacific crude,crude only,2022Q2,117.14,57,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000013/cop-20220630.htm
+ConocoPhillips,Asia Pacific crude,crude only,2022Q3,108.99,63,https://www.sec.gov/Archives/edgar/data/1163165/000116316522000017/cop-20220930.htm
+BP,Europe liquids,"crude, condensate and NGLs",2021Q1,61.72,,https://www.sec.gov/Archives/edgar/data/313807/000031380722000017/a31032022bp6kq1.htm
+BP,Europe liquids,"crude, condensate and NGLs",2021Q2,69.19,,https://www.sec.gov/Archives/edgar/data/313807/000162828022020116/bp-20220630.htm
+BP,Europe liquids,"crude, condensate and NGLs",2021Q3,74.02,,https://www.sec.gov/Archives/edgar/data/313807/000031380722000029/a30092022bp6kq3.htm
+BP,Europe liquids,"crude, condensate and NGLs",2022Q1,104.41,,https://www.sec.gov/Archives/edgar/data/313807/000031380722000017/a31032022bp6kq1.htm
+BP,Europe liquids,"crude, condensate and NGLs",2022Q2,113.92,,https://www.sec.gov/Archives/edgar/data/313807/000162828022020116/bp-20220630.htm
+BP,Europe liquids,"crude, condensate and NGLs",2022Q3,94.21,,https://www.sec.gov/Archives/edgar/data/313807/000031380722000029/a30092022bp6kq3.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2021Q1,57.48,,https://www.sec.gov/Archives/edgar/data/313807/000031380722000017/a31032022bp6kq1.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2021Q2,64.44,,https://www.sec.gov/Archives/edgar/data/313807/000162828022020116/bp-20220630.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2021Q3,68.67,,https://www.sec.gov/Archives/edgar/data/313807/000031380722000029/a30092022bp6kq3.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2022Q1,88.84,,https://www.sec.gov/Archives/edgar/data/313807/000031380722000017/a31032022bp6kq1.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2022Q2,106.77,,https://www.sec.gov/Archives/edgar/data/313807/000162828022020116/bp-20220630.htm
+BP,Rest of World liquids,"crude, condensate and NGLs",2022Q3,101.82,,https://www.sec.gov/Archives/edgar/data/313807/000031380722000029/a30092022bp6kq3.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2021Q1,56.4,,https://www.sec.gov/Archives/edgar/data/879764/000110465922051830/tm2213460d1_ex99-1.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2021Q2,62.9,,https://www.sec.gov/Archives/edgar/data/879764/000110465922083444/tot-20220630xex99d1.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2021Q3,67.1,,https://www.sec.gov/Archives/edgar/data/879764/000110465922111779/tm2228787d1_ex99-1.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2022Q1,90.1,,https://www.sec.gov/Archives/edgar/data/879764/000110465922051830/tm2213460d1_ex99-1.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2022Q2,102.9,,https://www.sec.gov/Archives/edgar/data/879764/000110465922083444/tot-20220630xex99d1.htm
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",2022Q3,93.6,,https://www.sec.gov/Archives/edgar/data/879764/000110465922111779/tm2228787d1_ex99-1.htm
+ExxonMobil,non-US crude,crude (XOM label),2021Q1,53.41,,https://www.sec.gov/Archives/edgar/data/34088/000003408822000005/f8k4q21992.htm
+ExxonMobil,non-US crude,crude (XOM label),2021Q2,60.52,,https://www.sec.gov/Archives/edgar/data/34088/000003408822000005/f8k4q21992.htm
+ExxonMobil,non-US crude,crude (XOM label),2021Q3,64.89,,https://www.sec.gov/Archives/edgar/data/34088/000003408822000005/f8k4q21992.htm
+ExxonMobil,non-US crude,crude (XOM label),2022Q1,89.71,,https://www.sec.gov/Archives/edgar/data/34088/000003408823000011/f8k4q22992.htm
+ExxonMobil,non-US crude,crude (XOM label),2022Q2,103.15,,https://www.sec.gov/Archives/edgar/data/34088/000003408823000011/f8k4q22992.htm
+ExxonMobil,non-US crude,crude (XOM label),2022Q3,91.42,,https://www.sec.gov/Archives/edgar/data/34088/000003408823000011/f8k4q22992.htm

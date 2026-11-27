@@ -1,0 +1,13 @@
+ticker,period,cffo_musd,capex_musd,weighted_shares_m,shares_per_us_listing,source,cffo_ex_wc_musd,ex_wc_source
+CVX,9M2022,37104,8139,1938.524,1,Chevron 10-Q Q3 2022 (XBRL),35932,"CFFO less IncreaseDecreaseInOperatingCapital (-1,172), 10-Q XBRL"
+CVX,9M2026,41161,12612,1968.833,1,Chevron 10-Q Q3 2026 (XBRL),43379,"CFFO plus IncreaseDecreaseInOperatingCapital (2,218), 10-Q XBRL"
+XOM,9M2022,59176,12624,4227,1,Exxon 10-Q Q3 2022 (XBRL),59170,Exxon Q3 2022 release reconciliation: working capital change 6
+XOM,9M2026,57910,20175,4172,1,ExxonMobil Holdings 10-Q Q3 2026 (XBRL),59551,"Exxon Q3 2026 release: CFFO excluding working capital 59,551"
+COP,9M2022,21722,7626,1285.739,1,ConocoPhillips 10-Q Q3 2022 (XBRL),22095,COP 10-Q Q3 2022 working capital adjustments total -373
+COP,9M2026,18924,9105,1210.736,1,ConocoPhillips 10-Q Q3 2026 0001163165-26-000045 (capex = Capital expenditures and investments),19735,COP 10-Q Q3 2026 working capital adjustments total -811
+SHEL,9M2022,46009,16182,7443.1,2,Shell Q3 2022 6-K exhibit 99.2 0001306965-22-000027,58911,"Shell Q3 2022: CFFO excl. working capital 61,834 less pre-tax cost of supplies adjustment 2,923 (replacement cost basis)"
+SHEL,9M2026,48538,15366,5615.5,2,Shell Q3 2026 6-K exhibit 99.2 0001628280-26-068044,53721,"Shell Q3 2026: CFFO excl. working capital 56,910 less pre-tax cost of supplies adjustments 2,339 (Marketing) + 850 (Chemicals & Products) = 3,189 (Shell: $3.2bn)"
+TTE,9M2022,41749,11593,2589,1,TotalEnergies Q3 2022 6-K exhibit 99.1 0001104659-22-111779,36595,"TotalEnergies Q3 2022: operating cash flow before working capital changes 36,595 (replacement cost)"
+TTE,9M2026,29609,13302,2202,1,TotalEnergies Q3 2026 6-K exhibit 99.1 0001104659-26-119833,30635,"TotalEnergies Q3 2026: CFFO excluding working capital 30,635 (replacement cost)"
+BP,9M2022,27361,8373,19260.486,6,BP Q3 2022 6-K 0000313807-22-000029,24005,"BP Q3 2022: CFO 27,361 less movements 577 less inventory holding gains 2,779"
+BP,9M2026,28547,9293,15516.394,6,BP Q3 2026 6-K 0000313807-26-000018,35007,"BP Q3 2026: CFO 28,547 plus movements 11,789 less inventory holding gains 5,329"

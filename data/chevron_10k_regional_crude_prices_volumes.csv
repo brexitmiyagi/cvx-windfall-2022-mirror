@@ -1,0 +1,25 @@
+year,region,crude_price_usd_bbl,net_crude_production_kbd,source
+2022,Other Americas,90.04,144,"Chevron 2023 10-K Table IV and Net Production table https://www.sec.gov/Archives/edgar/data/93410/000009341024000013/cvx-20231231.htm"
+2022,Africa,100.82,198,same
+2022,Asia,85.64,115,same
+2022,Australia,98.00,42,same
+2022,Europe,102.00,13,same
+2022,TCO (affiliates),85.71,278,"same; affiliates crude volume (mostly TCO)"
+2023,Other Americas,72.85,146,"Chevron 2025 10-K Table IV; 2023 10-K Net Production table"
+2023,Africa,72.86,198,same
+2023,Asia,70.05,110,same
+2023,Australia,78.93,40,same
+2023,Europe,83.00,12,same
+2023,TCO (affiliates),66.44,281,same
+2024,Other Americas,70.06,147,"Chevron 2025 10-K Table IV and Net Production table https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
+2024,Africa,75.69,183,same
+2024,Asia,71.22,111,same
+2024,Australia,74.20,40,same
+2024,Europe,77.47,11,same
+2024,TCO (affiliates),67.02,286,same
+2025,Other Americas,64.02,217,"same; Other Americas 2025 includes Guyana 119 kbd averaged over the year (owned from 18 July)"
+2025,Africa,66.30,146,same
+2025,Asia,64.06,112,same
+2025,Australia,65.08,37,same
+2025,Europe,70.49,11,same
+2025,TCO (affiliates),56.88,398,same

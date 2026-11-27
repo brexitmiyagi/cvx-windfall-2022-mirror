@@ -1,0 +1,10 @@
+item,period,value,unit,source
+tengiz_crude_output,FY2025,39,million tonnes,"Kazakhstan Ministry of Energy via Kursiv, 22 Jul 2026 https://kz.kursiv.media/en/2026-07-22/engk-yeri-tengizchevroil-aims-for-40m-tons-of-oil-despite-slow-start/"
+tengiz_crude_output,H1 2026,16.6,million tonnes,same
+tengiz_crude_output,Jan-Sep 2026,26.7,million tonnes,"Vice Minister of Energy via Tengrinews, 13 Oct 2026 (88% of Jan-Sep 2025) https://en.tengrinews.kz/kazakhstan_news/oil-production-decreased-at-kazakhstans-largest-fields-274211/"
+tengiz_jan_sep_vs_2025,Jan-Sep 2026,0.88,ratio,same
+cpc_shipments,H1 2026,33.35,million tonnes,"KazMunayGas via Interfax, 18 Aug 2026 (H1 2025 36.024) https://interfax.com/newsroom/top-stories/118745/"
+guyana_profit_oil_inflows,Q1 2026,466.71,US$ million,"Bank of Guyana NRF quarterly report, March 2026 (seven approximately 1-million-barrel cargoes) https://bankofguyana.org.gy/bog3/images/accounts_budgeting/natural_resource_fund/quarterly/nrf-march2026-quarterly.pdf"
+guyana_profit_oil_lifts,Q1 2026,7,cargoes of about 1 million barrels,same
+guyana_profit_oil_inflows,Q2 2026,1127.7,US$ million,"592Hub NRF tracker (secondary; says it is confirmed against Bank of Guyana quarterly reports; the Q2 report itself was behind a verification page) https://592hub.com/tools/nrf-tracker"
+guyana_profit_oil_lifts,Q2 2026,11,cargoes of about 1 million barrels,same
