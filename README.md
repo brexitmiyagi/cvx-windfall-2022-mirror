@@ -139,6 +139,24 @@ Run earnings_model.py before q4_forecast.py and windfall_decomposition.py, and o
 - data/sa_wti_front_month_futures_monthly.csv: Seeking Alpha CL1:COM weekday closes, averaged by month.
 - data/sa_brent_front_month_futures_monthly.csv and data/sa_brent_front_month_futures_daily_2026.csv: Seeking Alpha CO1:COM closes.
 
+
+## My Q4 2026 calls
+
+Written down on 28 November 2026, before any of these companies reported. Realised prices in $ a barrel, with my 68% range. I built them against the ICE front-month future, before I moved the Chevron work over to Dated Brent, and I'm not changing them. I'll score each one against both the front month and Dated within 48 hours of each report, misses included.
+
+- ConocoPhillips, Alaska crude: $108.62 ($105.56 to $111.67)
+- ConocoPhillips, EMENA crude: $106.06 ($103.09 to $109.03)
+- ConocoPhillips, Asia Pacific crude: $110.04 ($106.40 to $113.68)
+- BP, Europe liquids: $104.47 ($98.93 to $110.01)
+- BP, Rest of World liquids: $97.34 ($91.55 to $103.14)
+- TotalEnergies, average liquids (consolidated): $94.48 ($92.14 to $96.81)
+- ExxonMobil, non-US crude: $93.66 ($91.89 to $95.44)
+- Equinor, E&P Norway liquids: $106.60 ($102.34 to $110.86)
+- Equinor, E&P International liquids: $92.72 ($90.24 to $95.21)
+- Chevron, international liquids: $96.07 ($93.32 to $98.82)
+- Chevron, adjusted EPS: $5.28 ($4.99 to $5.57), against a consensus of $5.65 from 20 analysts
+- Chevron, international crude against Dated: about $8 under, same as Q3. If it's less than about $4 under, the first half's edge was real and I'm wrong.
+
 ## Sources
 
 - Chevron Q3 2026 earnings release (8-K exhibit 99.1): https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm
@@ -217,7 +235,7 @@ Run earnings_model.py before q4_forecast.py and windfall_decomposition.py, and o
 - scripts/guyana_step.py: Hess's own 10-Qs give Guyana's crude price. It moved with spot (weight 0.94, +/-0.38). Guyana is about a quarter of Chevron's international oil, which adds about 0.24 to Chevron's weight (too small to see) and about $2.36 a barrel to its level, roughly a third of the $7.30 narrowing.
 - scripts/alaska_anomaly.py: against the State of Alaska's own ANS West Coast price, ConocoPhillips' Alaska crude sold $6.49 above ANS in Q3 2026, not $8.68. BP's ANS marker ran $2 to $4 below the state's price in 2026. ANS itself carries a large part of the physical premium (monthly weight 0.71, +/-0.11).
 - scripts/tco_loan_cash.py: the Tengizchevroil loan ($4.5bn through 2024, $3.5bn at end-2025). Chevron guides and discloses the repayments ($1bn in Q3 2025, Q1 2026 and Q3 2026) and counts them in its own adjusted free cash flow. What it hasn't guided is the roughly $1.5bn left after 2026. The script measures the step-down: $2bn in 2026, at most $1.5bn in 2027, nothing after.
-- scripts/lock_q4_2026_preregistration.py and scripts/score_q4_2026.py: the Q4 2026 forecasts are locked in preregistration/q4_2026.json, SHA-256 1c7e464c2b1fe41c27c7da545a1be777042d31ab6830216013f3cb15b5bf76e6. The scorer checks the hash before it scores anything.
+- scripts/lock_q4_2026_preregistration.py and scripts/score_q4_2026.py: my Q4 2026 calls, written out in full in the section below and in preregistration/q4_2026.json. The scorer checks the file against its SHA-256 (1c7e464c2b1fe41c27c7da545a1be777042d31ab6830216013f3cb15b5bf76e6) before it scores anything, so any later edit would show.
 
 - scripts/regional_decomposition.py: Chevron's own regional crude prices (10-K Table IV) against EIA Brent spot, 2022-2025, with a shift-share split. 2023-24 to 2025: +$3.09 = prices within regions +$3.80, mix -$0.63 (Tengiz's bigger share pulls it down). Also Chevron's quarterly international crude against Dated and against the front month, 2023-2026: against the future the 2026 gain is +$7.61, against Dated +$3.74, and Q3 2026 is back at -$8.04.
 - scripts/time_vs_physical.py: how much of CME's forward Dated-minus-futures gap is just the calendar, using the calendar-swap month spread. 37% to 56% for December 2026, 45% to 91% for January to April 2027. There's no free history of the Brent second month, so the past can't be split this way.
