@@ -1,0 +1,10 @@
+realised liquids per $1 of Brent: US $0.62, international $0.99 (US liquids include a lot of NGLs)
+upstream earnings = -5.73 + 0.695 x revenue + -2.90 post-Hess ($bn a quarter), r2 0.76, 12 quarters
+2026 liquids volumes: US 1469 kb/d, international 1026 kb/d
+bottom-up: each $1 of Brent moves upstream earnings about $486m a year
+top-down earnings fit: about $460m a year (Brent term; the crack term picks up part of it); Chevron 10-Q: about $600m (earnings and cash flow)
+2027 at Brent $83.58: upstream revenue $79.2bn, upstream earnings $20.6bn
+2028 at Brent $73.89: upstream revenue $74.0bn, upstream earnings $17.0bn
+2029 at Brent $71.06: upstream revenue $73.7bn, upstream earnings $16.8bn
+2030 at Brent $69.50: upstream revenue $74.4bn, upstream earnings $17.2bn
+2026 Q1-Q3 actual upstream earnings: $17.8bn (annualised $23.7bn) at Brent $93.22

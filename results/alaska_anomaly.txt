@@ -1,0 +1,20 @@
+ConocoPhillips Alaska crude vs two ANS prices, $/bbl
+  2021Q1  COP 59.56 | Alaska DOR ANS West Coast 61.02 (COP -1.46) | BP ANS marker 
+  2021Q2  COP 67.87 | Alaska DOR ANS West Coast 68.55 (COP -0.68) | BP ANS marker 
+  2021Q3  COP 72.55 | Alaska DOR ANS West Coast 73.12 (COP -0.57) | BP ANS marker 
+  2022Q1  COP 95.54 | Alaska DOR ANS West Coast 96.82 (COP -1.28) | BP ANS marker 
+  2022Q2  COP 114.77 | Alaska DOR ANS West Coast 114.86 (COP -0.09) | BP ANS marker 
+  2022Q3  COP 103.90 | Alaska DOR ANS West Coast 100.72 (COP +3.18) | BP ANS marker 
+  2025Q1  COP 76.58 | Alaska DOR ANS West Coast 74.60 (COP +1.98) | BP ANS marker 75.83 (COP +0.75)
+  2025Q2  COP 70.87 | Alaska DOR ANS West Coast 69.57 (COP +1.30) | BP ANS marker 68.82 (COP +2.05)
+  2025Q3  COP 72.72 | Alaska DOR ANS West Coast 70.40 (COP +2.32) | BP ANS marker 70.07 (COP +2.65)
+  2026Q1  COP 81.77 | Alaska DOR ANS West Coast 77.95 (COP +3.82) | BP ANS marker 77.55 (COP +4.22)
+  2026Q2  COP 108.49 | Alaska DOR ANS West Coast 106.90 (COP +1.59) | BP ANS marker 103.05 (COP +5.44)
+  2026Q3  COP 96.52 | Alaska DOR ANS West Coast 90.03 (COP +6.49) | BP ANS marker 87.84 (COP +8.68)
+  COP minus ANS West Coast: mean +1.38, sd 2.37 over 12 quarters
+  Q3 2026 ANS by month: 78.61, 85.95, 105.53; a September-heavy cargo schedule moves the quarter a lot
+
+ANS West Coast Dated weight, monthly 2015-01 to 2026-10: 0.71 (+/-0.11, 142 months)
+  2015-01 to 2021-12: 1.06 (+/-0.23, 84 months)
+  2022-01 to 2026-12: 0.60 (+/-0.19, 58 months)
+  ANS minus EIA Brent spot, 2026 by month: 01 -1.76, 02 -1.40, 03 -3.61, 04 -6.12, 05 +7.52, 06 +9.48, 07 -5.14, 08 -5.12, 09 -8.62, 10 -1.72

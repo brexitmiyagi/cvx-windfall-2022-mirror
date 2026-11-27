@@ -1,0 +1,17 @@
+Strip, 2027-2036 average $71.50 vs SEC price ~$69.14: inflows x 1.034
+  U.S.              SEC measure $ 41931m | timing 4.3 yrs | tax 19% | at strip and 7%: $ 50755m ($25.82 a share)
+  Other Americas    SEC measure $ 14229m | timing 4.1 yrs | tax 28% | at strip and 7%: $ 16889m ($8.59 a share)
+  Africa            SEC measure $  3382m | timing 2.7 yrs | tax 54% | at strip and 7%: $  4046m ($2.06 a share)
+  Asia              SEC measure $  8688m | timing 6.4 yrs | tax 59% | at strip and 7%: $ 10884m ($5.54 a share)
+  Australia         SEC measure $ 24187m | timing 4.9 yrs | tax 39% | at strip and 7%: $ 28908m ($14.71 a share)
+  Europe            SEC measure $   327m | timing 3.8 yrs | tax 42% | at strip and 7%: $   400m ($0.20 a share)
+  TCO               SEC measure $ 16851m | timing 3.0 yrs | tax 30% | at strip and 7%: $ 19230m ($9.78 a share)
+  Other affiliates  SEC measure $  2227m | timing 4.3 yrs | tax 35% | at strip and 7%: $  2603m ($1.32 a share)
+
+Upstream, proved reserves only: $133.7bn ($68.03 a share)
+Downstream: $2.6bn a year at a $25.65 crack, capitalised at 7%: $37.3bn ($19.00 a share)
+Corporate and other: $-2.3bn a year: $-32.4bn ($-16.46 a share)
+Net debt -$20.7bn, Tengiz loan +$1.5bn
+Proved-only NAV: $119.5bn, $60.80 a share
+At $213.60 the market value is $420bn, so the price carries $300bn ($152.80 a share) for everything not yet booked as proved: probable resources, exploration, Guyana growth beyond bookings, Venezuela.
+Cross-check: my cash-model fair value at 7% is $190.78 a share (bottom_up_model.py). The gap to the proved-only NAV, $129.98, is the value of Chevron replacing its reserves at the capex in my rule.

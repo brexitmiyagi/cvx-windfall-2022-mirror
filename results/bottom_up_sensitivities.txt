@@ -1,0 +1,1 @@
+target 212.04, curve+5 target 238.20 (+26.16); fair value 190.78, 2025 crack fair value 171.18 (-19.60)

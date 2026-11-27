@@ -1,0 +1,6 @@
+cash conversion (reported cash before working capital minus adjusted earnings plus DD&A), $bn: 2023 -3.3, 2024 -5.2, 2025 +1.2, 2026 (9M, annualised) +0.1
+Chevron 10-K: distributions minus income from equity affiliates 2023 -$0.89bn, 2024 -$0.37bn, 2025 +$2.28bn; TCO completed its Future Growth Project in 2025
+cash conversion drawn from: 2025 and 2026, after TCO's expansion (base)
+FULL UNCERTAINTY (1,000 joint draws): fair value median $196.72, 90% range $159.67 to $238.31
+  12-month target median $219.42, 90% range $188.59 to $251.02
+  from $213.60: negative return 24% of draws; below +2% (old SELL line) 32%; below -5% (new SELL line) 11%; above +12% (BUY) 24%

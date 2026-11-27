@@ -1,0 +1,9 @@
+lag 0 months: LNG = 5.84 + 0.0600 x Brent, r2 0.46
+lag 1 months: LNG = 7.56 + 0.0380 x Brent, r2 0.19
+lag 2 months: LNG = 4.24 + 0.0798 x Brent, r2 0.49
+lag 3 months: LNG = 1.73 + 0.1105 x Brent, r2 0.97
+lag 4 months: LNG = 3.94 + 0.0832 x Brent, r2 0.85
+lag 5 months: LNG = 2.96 + 0.0974 x Brent, r2 0.68
+lag 6 months: LNG = 4.99 + 0.0740 x Brent, r2 0.18
+lag 7 months: LNG = 13.09 + -0.0339 x Brent, r2 0.04
+oil and condensate vs Brent, no lag: r2 0.98

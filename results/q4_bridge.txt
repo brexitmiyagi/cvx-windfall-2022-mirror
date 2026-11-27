@@ -1,0 +1,6 @@
+My Q4 adjusted earnings ex-timing $10317m ($5.28); consensus needs $11046m ($5.65); gap $729m ($0.37 a share)
+(1) international realisations at Q2's discount to Dated instead of Q3's: $4.14 x 1010 kbd x 92 days x 0.695 = +$267m (+$0.14)
+(2) Q2-Q3 2026 average beat of my fit (adjusted earnings before timing): +$248m (+$0.13)
+    both together: $5.54, still $0.11 short of consensus
+(3) timing effects inside adjusted earnings in 2026: 2026Q1 -2940m ($-1.50), 2026Q2 +1540m ($+0.79), 2026Q3 -1580m ($-0.81)
+So: the realisation question is worth about $0.14 a share in Q4. Timing effects have moved a quarter by -$1.50 to +$0.79 this year, so the EPS call is noisy; the realisation call is the cleaner one to score.

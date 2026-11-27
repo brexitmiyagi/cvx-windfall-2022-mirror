@@ -1,0 +1,5 @@
+Product margin over the front month vs the spot-minus-front-month gap (NY Harbor basket):
+  levels, 2015-2026                              pass-through 3.35 (95% interval 2.74 to 3.95), 143 months
+  monthly changes, 2015-2026                     pass-through 0.52 (95% interval 0.21 to 0.84), 142 months
+  monthly changes, 2022-2026                     pass-through 0.53 (95% interval 0.01 to 1.05), 59 months
+  monthly changes, 2015-2021                     pass-through 0.48 (95% interval 0.14 to 0.81), 83 months

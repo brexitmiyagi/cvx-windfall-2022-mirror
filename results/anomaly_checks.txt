@@ -1,0 +1,33 @@
+1) CHEVRON MIX CHECK. Pre-war (2023-2025) discount to the future -8.69, spot-future gap 0.86
+  2025Q3: international liquids 1099 kb/d, discount to future -4.83 (vs pre-war +3.86), spot-future gap +1.04, excess over full capture +3.68
+  2026Q1: international liquids  974 kb/d, discount to future -0.18 (vs pre-war +8.51), spot-future gap +3.04, excess over full capture +6.33
+  2026Q2: international liquids 1094 kb/d, discount to future -0.29 (vs pre-war +8.40), spot-future gap +5.93, excess over full capture +3.33
+  2026Q3: international liquids 1010 kb/d, discount to future -5.17 (vs pre-war +3.52), spot-future gap +5.04, excess over full capture -0.66
+  Partitioned Zone crude 65 kb/d in 2025 (10-K) = 5.9% of international liquids. Even fully shut in, those barrels would have to sell $47.71 below Chevron's international average to explain the 2026 average excess of $3.00
+  and Q2 2026 volume (1094 kb/d) was back at the Q3 2025 level (1099) while the excess was largest, so volume loss is not the driver
+  the step came in 2025Q3, when Hess (Guyana) barrels joined: discount to the future -4.83 vs the 2023-2025Q2 average -9.17.
+  measured from the post-Hess quarter (2025Q3) instead, Chevron captured 82% of the 2026 premium
+
+2) CHEVRON US LIQUIDS vs WTI AND PROPANE
+  2023Q1: US liquids 59.06, WTI 75.93, propane $34.50/bbl (45% of WTI), discount to WTI -16.87
+  2023Q2: US liquids 56.29, WTI 73.40, propane $28.71/bbl (39% of WTI), discount to WTI -17.11
+  2023Q3: US liquids 62.42, WTI 82.28, propane $28.53/bbl (35% of WTI), discount to WTI -19.86
+  2024Q1: US liquids 57.37, WTI 77.50, propane $35.45/bbl (46% of WTI), discount to WTI -20.13
+  2024Q2: US liquids 59.85, WTI 81.79, propane $31.64/bbl (39% of WTI), discount to WTI -21.94
+  2024Q3: US liquids 54.86, WTI 76.40, propane $30.91/bbl (40% of WTI), discount to WTI -21.54
+  2025Q1: US liquids 55.26, WTI 71.78, propane $37.74/bbl (53% of WTI), discount to WTI -16.52
+  2025Q2: US liquids 47.77, WTI 64.69, propane $32.87/bbl (51% of WTI), discount to WTI -16.92
+  2025Q3: US liquids 48.12, WTI 65.79, propane $28.97/bbl (44% of WTI), discount to WTI -17.67
+  2026Q1: US liquids 51.94, WTI 72.74, propane $27.48/bbl (38% of WTI), discount to WTI -20.80
+  2026Q2: US liquids 70.80, WTI 95.11, propane $32.91/bbl (35% of WTI), discount to WTI -24.31
+  2026Q3: US liquids 62.72, WTI 87.12, propane $31.35/bbl (36% of WTI), discount to WTI -24.40
+  fit on WTI alone: r2 0.94; on WTI and propane: realised = -5.23 + 0.724 x WTI + 0.209 x propane ($/bbl), r2 0.95
+  propane as a share of WTI: 2023-2025 44%, 2026 36%; 2026 miss of the WTI-only fit -1.17, of the WTI+propane fit -0.89
+
+3) CONOCOPHILLIPS ALASKA vs THE ALASKA NORTH SLOPE MARKER (BP 6-K)
+  2025Q1: ANS 75.83, Brent 75.73 (ANS minus Brent +0.10); COP Alaska 76.58 (minus ANS +0.75)
+  2025Q2: ANS 68.82, Brent 67.88 (ANS minus Brent +0.94); COP Alaska 70.87 (minus ANS +2.05)
+  2025Q3: ANS 70.07, Brent 69.13 (ANS minus Brent +0.94); COP Alaska 72.72 (minus ANS +2.65)
+  2026Q1: ANS 77.55, Brent 81.13 (ANS minus Brent -3.58); COP Alaska 81.77 (minus ANS +4.22)
+  2026Q2: ANS 103.05, Brent 103.85 (ANS minus Brent -0.80); COP Alaska 108.49 (minus ANS +5.44)
+  2026Q3: ANS 87.84, Brent 96.99 (ANS minus Brent -9.15); COP Alaska 96.52 (minus ANS +8.68)

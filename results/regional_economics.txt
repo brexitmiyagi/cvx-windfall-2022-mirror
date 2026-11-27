@@ -1,0 +1,19 @@
+2025 ($m; affiliates at Chevron's share)
+  U.S.             revenue  26085 | production cost 26.8% | royalties/other tax  5.6% | income tax rate 22.2% | after-tax cash 60.7% | keeps 0.73 of an extra $1
+  Other Americas   revenue   5310 | production cost 15.6% | royalties/other tax  1.0% | income tax rate 32.0% | after-tax cash 74.4% | keeps 0.67 of an extra $1
+  Africa           revenue   4303 | production cost 34.0% | royalties/other tax  4.4% | income tax rate 29.2% | after-tax cash 54.5% | keeps 0.68 of an extra $1
+  Asia             revenue   5205 | production cost 20.3% | royalties/other tax  0.4% | income tax rate 55.9% | after-tax cash 47.8% | keeps 0.44 of an extra $1
+  Australia        revenue   8600 | production cost  6.1% | royalties/other tax  2.5% | income tax rate 33.1% | after-tax cash 70.3% | keeps 0.65 of an extra $1
+  Europe           revenue    284 | production cost 27.8% | royalties/other tax  1.1% | income tax rate   n/a | after-tax cash 52.8% | keeps n/a of an extra $1
+  TCO (affiliate)  revenue   8362 | production cost  7.6% | royalties/other tax 16.5% | income tax rate 30.2% | after-tax cash 69.5% | keeps 0.58 of an extra $1
+  revenue-weighted share kept from an extra $1 of revenue: 0.66 (bottom-up model upstream fit: 0.695)
+2024 ($m; affiliates at Chevron's share)
+  U.S.             revenue  24700 | production cost 22.2% | royalties/other tax  5.9% | income tax rate 22.0% | after-tax cash 62.9% | keeps 0.73 of an extra $1
+  Other Americas   revenue   3909 | production cost 23.7% | royalties/other tax  1.7% | income tax rate 29.0% | after-tax cash 50.1% | keeps 0.70 of an extra $1
+  Africa           revenue   5849 | production cost 28.4% | royalties/other tax  2.8% | income tax rate 50.1% | after-tax cash 47.6% | keeps 0.48 of an extra $1
+  Asia             revenue   5477 | production cost 17.1% | royalties/other tax  0.4% | income tax rate 54.0% | after-tax cash 51.7% | keeps 0.46 of an extra $1
+  Australia        revenue  10093 | production cost  5.4% | royalties/other tax  2.1% | income tax rate 30.2% | after-tax cash 72.7% | keeps 0.68 of an extra $1
+  Europe           revenue    319 | production cost 23.2% | royalties/other tax  0.9% | income tax rate 75.4% | after-tax cash 46.1% | keeps 0.24 of an extra $1
+  TCO (affiliate)  revenue   7240 | production cost  9.6% | royalties/other tax 15.4% | income tax rate 30.0% | after-tax cash 57.9% | keeps 0.59 of an extra $1
+  revenue-weighted share kept from an extra $1 of revenue: 0.65 (bottom-up model upstream fit: 0.695)
+upstream slope 0.695 (fit) -> fair value $190.78, target $212.04; slope 0.66 (10-K regions) -> fair value $193.66, target $213.65

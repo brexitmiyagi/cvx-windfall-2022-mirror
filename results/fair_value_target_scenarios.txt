@@ -1,0 +1,62 @@
+Cash fit per quarter: const -8.44, Brent 0.193, crack 0.056, Hess 2.53 ($bn)
+house cost of equity 7.68%, growth after 2030 1%
+
+free cash flow at the strip ($bn): 2027 31.8 (capex 20.0), 2028 24.3 (capex 18.6), 2029 22.5 (capex 18.2), 2030 21.9 (capex 17.9)
+
+FAIR VALUE at the strip, house rate: $168.16
+brent  coe_6.90  coe_7.68  coe_8.58  coe_9.26
+strip    189.61    168.16    148.93    137.16
+   60    132.19    116.85    103.11     94.70
+   65    159.26    140.73    124.14    113.98
+   70    186.32    164.61    145.17    133.27
+   75    215.49    190.35    167.83    154.05
+   80    244.66    216.08    190.50    174.84
+   85    273.82    241.82    213.16    195.63
+   90    302.99    267.56    235.83    216.41
+   95    338.45    298.86    263.40    241.70
+flat Brent that makes fair value = $210.95 at 6.90%: $74.22
+flat Brent that makes fair value = $210.95 at 7.68%: $79.00
+flat Brent that makes fair value = $210.95 at 8.58%: $84.51
+flat Brent that makes fair value = $210.95 at 9.26%: $88.69
+EIA Brent averaged $77.38 over 2023-2025
+
+SUM OF THE PARTS (strip, 7.68%): upstream and corporate $123.75, downstream and chemicals $44.40, total $168.16
+  check on the split: crack term gave $9.23bn of cash in 9M 2026; reported downstream earnings were $8.98bn plus about $1.0bn of downstream DD&A
+  memo, inside upstream: Chevron's half of TCO earned $3.08bn annualised in 2026. Venezuela growth beyond today's volumes, NOT in the value: $3.89 a share at 7.68%
+
+RECONCILIATION WITH CHEVRON
+  my Brent to cover capex plus the $14.0bn dividend, 2027 volumes, crack $35.25: $58.21 (Chevron says under $50 through 2030)
+  my Brent to cover capex plus the $14.0bn dividend, 2030 volumes, crack $30.00: $57.43 (Chevron says under $50 through 2030)
+  my Brent to cover capex plus the $14.0bn dividend, 2030 volumes, crack $26.00: $58.80 (Chevron says under $50 through 2030)
+  using Chevron's own $0.6bn per $1 on the 2026 run-rate ($57.9bn at Brent $93.22), crack $55.25, capex $18bn: $50.10
+  using Chevron's own $0.6bn per $1 on the 2026 run-rate ($57.9bn at Brent $93.22), crack $35.25, capex $18bn: $57.52
+  my free cash at flat $70, crack $30: 2026 $19.0bn, 2027 $19.8bn, 2028 $20.6bn, 2029 $21.4bn, 2030 $22.2bn; growth 2026-2030 3.9% a year (Chevron: over 10%)
+  if Chevron delivers 10% a year at $70, 2030 free cash is $27.9bn, $5.7bn above mine; adding that ramp at the strip: fair value $206.46
+  the plan adds $38.31 a share to fair value at the strip
+
+SCENARIOS
+                                           scenario  probability  brent_2028  fair_value  dcf_one_year_out  yield_2028  target_12m  return_with_dividend_pct
+                    Bear: Brent flat $60, crack $28          0.2       60.00      111.29            113.01      120.89      116.95                     -41.2
+                                    Base: the strip          0.4       73.89      168.16            164.91      209.60      187.25                      -7.9
+Plan: strip plus Chevron delivering its >10% growth          0.2       73.89      206.46            205.43      234.09      219.76                       7.6
+                    Bull: Brent flat $85, crack $40          0.2       85.00      256.10            259.68      281.99      270.83                      31.8
+probability-weighted 12-month target $196.41, return with dividend -3.5%; weighted fair value $182.03
+my weighted 2028 Brent $73.33 vs the strip $73.89
+base-case 12-month target $187.25, return -7.9%
+rating bands at 7.68% +/- 5: SELL below 2.68% expected return, BUY above 12.68%
+price levels on the weighted target: SELL above $198.21, BUY below $180.62
+$1 on the whole Brent curve moves the weighted target about $5.37; $1bn of annual capex about $8.12
+HOLD needs the weighted target up $13.08: whole curve +$2.43, or capex $1.61bn a year below my rule
+moving 10 points of probability from bear to bull adds $15.39: target $211.80, return 3.8%
+
+OPTIONS-WEIGHTED 12-MONTH TARGET
+market odds on Dec 2028 Brent, my model, no plan: $197.75, return with dividend -2.9%
+same, with Chevron hitting its plan in every state: $227.40, return 11.2%
+  plan credited at 25%: $205.17, return 0.6%
+  plan credited at 50%: $212.58, return 4.1%
+rating levels on the options-weighted target: SELL above $199.52, BUY below $181.82
+HOLD needs the options-weighted target up $11.73: whole curve +$2.18, or capex $1.45bn a year below my rule
+share of Chevron's plan you have to believe for HOLD: 40%
+at the long-run beta of 0.94 (cost of equity 9.00%) the price needs flat Brent of $87.06
+
+cost of equity that makes $210.95 fair at the curve: 6.28%

@@ -1,0 +1,10 @@
+episode 2022; spot minus future, quarterly average: pre +0.01, shock +5.25
+       company                         series        steadiest  sd_spot  sd_spot_lag  sd_fut  sd_fut_lag  disc_spot_2025  disc_spot_2026  disc_fut_2025  disc_fut_2026  captured_pct
+       Chevron          international liquids           future     2.82        10.03    1.87        7.60           -5.82           -9.88          -5.82          -4.62         22.95
+ConocoPhillips                   Alaska crude             spot     2.67         5.73    4.33        4.58           -1.05           -0.19          -1.06           5.05        116.61
+ConocoPhillips                    EMENA crude             spot     3.01         5.88    4.77        4.94           -2.20           -0.76          -2.19           4.52        128.14
+ConocoPhillips             Asia Pacific crude             spot     3.53         7.44    6.30        7.31           -0.21            5.53          -0.23          10.80        210.31
+            BP                 Europe liquids             spot     3.48        11.57    3.89        9.53            0.60           -0.67           0.61           4.58         75.75
+            BP          Rest of World liquids future lagged 1m     4.13         4.73    4.70        3.10           -4.18           -5.71          -4.17          -0.46         70.85
+ TotalEnergies average liquids (consolidated)           future     2.47         7.82    1.82        5.41           -5.57           -9.32          -5.57          -4.07         28.63
+    ExxonMobil                   non-US crude             spot     1.24         8.00    1.95        5.90           -8.10          -10.09          -8.09          -4.84         62.08

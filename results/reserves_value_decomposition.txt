@@ -1,0 +1,17 @@
+standardized measure: $145.0bn (end 2023) -> $111.8bn (end 2025), change $-33.2bn
+  sales of oil and gas produced net of production costs     -90.8
+  development costs incurred                                +27.9
+  purchases of reserves                                     +20.3
+  sales of reserves                                         -10.1
+  extensions discoveries and improved recovery              +15.7
+  revisions of previous quantity estimates                  +10.9
+  net changes in prices development and production costs    -53.1
+  accretion of discount                                     +36.2
+  net change in income tax                                   +9.8
+  sum of changes -33.2 (ties: True)
+2023: proved reserves 11.1bn BOE, standardized measure $145.0bn, $13.06 per BOE
+2024: proved reserves 9.8bn BOE, standardized measure $119.9bn, $12.24 per BOE
+2025: proved reserves 10.6bn BOE, standardized measure $111.8bn, $10.55 per BOE
+quantity items (purchases, sales, extensions, revisions): +36.8; price and cost changes: -53.1; produced and sold: -90.8; development spent: +27.9; accretion +36.2; tax +9.8
+Hess: 2025 purchases of reserves $18.7bn of standardized measure, against $45.2bn of stock plus $8.8bn of debt assumed: 35%
+fall split: barrels 18% (11.1 to 10.6bn BOE), value per barrel 82% ($13.06 to $10.55)

@@ -1,0 +1,21 @@
+1) BUYBACK COVER AT THE STRIP (my free cash = operating cash before working capital less capex; spot fit)
+   dividend $13.99bn a year ($7.12 x 1965.4m shares); Q4 buyback guidance $2.5-3.0bn, $10-12bn annualised
+   2027: Brent $83.58, crack $44.75, free cash $31.8bn, after the dividend $17.8bn -> covers 148-178% of a $10-12bn buyback
+   2028: Brent $73.89, crack $35.25, free cash $24.3bn, after the dividend $10.3bn -> covers 86-103% of a $10-12bn buyback
+   2029: Brent $71.06, crack $32.00, free cash $22.5bn, after the dividend $8.5bn -> covers 71-85% of a $10-12bn buyback
+   2030: Brent $69.50, crack $30.00, free cash $21.9bn, after the dividend $7.9bn -> covers 66-79% of a $10-12bn buyback
+   net debt $20.7bn (total debt $33.5bn) at 30 Sep 2026; operating lease payments are already inside operating cash
+   the DCF discounts cash after interest, so it is an equity value; net debt is not subtracted again
+
+2) SUM OF THE PARTS at the strip, 7.0% (a split of the cash fit, not segment accounts)
+   upstream and corporate $137.36, downstream and chemicals $49.19, total $186.55 a share
+   inside upstream: Chevron's half of TCO earned $3.08bn annualised in 9M 2026; Guyana (30% of Stabroek) is in the post-Hess term and the 2.5% growth
+
+3) AGAINST PEERS (my six-major ruler: run-rate operating cash before working capital, replacement cost for the Europeans)
+   COP   flat Brent the price needs 85.37, cost of equity the price implies at the curve 4.75%
+   XOM   flat Brent the price needs 84.47, cost of equity the price implies at the curve 6.12%
+   TTE   flat Brent the price needs 73.30, cost of equity the price implies at the curve 7.85%
+   CVX   flat Brent the price needs 71.49, cost of equity the price implies at the curve 8.04%
+   SHEL  flat Brent the price needs 46.69, cost of equity the price implies at the curve 15.10%
+   BP    flat Brent the price needs 35.40, cost of equity the price implies at the curve 23.78%
+   Chevron ranks 1 of 3 US majors on implied cost of equity (higher = cheaper) and 3 of 6 overall

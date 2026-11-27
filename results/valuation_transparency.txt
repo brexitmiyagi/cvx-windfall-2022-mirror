@@ -1,0 +1,5 @@
+Free cash at the strip ($bn): 2027 33.2 (Brent $83.58, capex $20.0bn), 2028 24.8 (Brent $73.89, capex $18.6bn), 2029 22.9 (Brent $71.06, capex $18.2bn), 2030 22.3 (Brent $69.50, capex $17.9bn)
+(a) DCF at end-2027: PV of 2028-2030 $61.5bn + PV of terminal value $306.6bn (terminal = 2030 FCF x 1.01 / (7.0% - 1%) = $375.6bn) = $368.0bn, $187.25 a share; terminal is 83% of it
+(b) 2028 FCF $24.8bn / 5.9% = $421.2bn, $214.29 a share
+Single-path target at the strip: $200.77 (shares 1965m)
+Check on 5.9%: 2025 cash from operations $33.9bn - capex $17.3bn = $16.6bn; average 2025 month-end close $151.65 (12 months) x 1856m weighted diluted shares = $281bn; yield 5.9%

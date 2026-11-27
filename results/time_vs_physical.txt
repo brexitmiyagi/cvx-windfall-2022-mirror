@@ -1,0 +1,37 @@
+Trade date 2026-11-19
+  DEC 26: Dated minus calendar +4.11 | one-month calendar spread +2.08 | time effect +2.08 to +3.12 | left for physical +0.99 to +2.03
+  JAN 27: Dated minus calendar +3.26 | one-month calendar spread +1.83 | time effect +1.83 to +2.74 | left for physical +0.52 to +1.43
+  FEB 27: Dated minus calendar +2.78 | one-month calendar spread +1.51 | time effect +1.51 to +2.27 | left for physical +0.51 to +1.27
+  MAR 27: Dated minus calendar +2.37 | one-month calendar spread +1.31 | time effect +1.31 to +1.96 | left for physical +0.41 to +1.06
+  APR 27: Dated minus calendar +2.12 | one-month calendar spread +1.24 | time effect +1.24 to +1.86 | left for physical +0.26 to +0.88
+Trade date 2026-11-20
+  DEC 26: Dated minus calendar +4.09 | one-month calendar spread +2.11 | time effect +2.11 to +3.16 | left for physical +0.93 to +1.98
+  JAN 27: Dated minus calendar +3.22 | one-month calendar spread +1.83 | time effect +1.83 to +2.74 | left for physical +0.48 to +1.39
+  FEB 27: Dated minus calendar +2.74 | one-month calendar spread +1.50 | time effect +1.50 to +2.25 | left for physical +0.49 to +1.24
+  MAR 27: Dated minus calendar +2.35 | one-month calendar spread +1.31 | time effect +1.31 to +1.97 | left for physical +0.38 to +1.04
+  APR 27: Dated minus calendar +1.92 | one-month calendar spread +1.24 | time effect +1.24 to +1.86 | left for physical +0.06 to +0.68
+Trade date 2026-11-23
+  DEC 26: Dated minus calendar +4.00 | one-month calendar spread +2.09 | time effect +2.09 to +3.14 | left for physical +0.86 to +1.91
+  JAN 27: Dated minus calendar +3.26 | one-month calendar spread +1.71 | time effect +1.71 to +2.56 | left for physical +0.70 to +1.55
+  FEB 27: Dated minus calendar +2.72 | one-month calendar spread +1.36 | time effect +1.36 to +2.04 | left for physical +0.68 to +1.36
+  MAR 27: Dated minus calendar +2.40 | one-month calendar spread +1.17 | time effect +1.17 to +1.75 | left for physical +0.65 to +1.23
+  APR 27: Dated minus calendar +2.05 | one-month calendar spread +1.08 | time effect +1.08 to +1.62 | left for physical +0.43 to +0.97
+Trade date 2026-11-24
+  DEC 26: Dated minus calendar +4.44 | one-month calendar spread +2.08 | time effect +2.08 to +3.12 | left for physical +1.32 to +2.36
+  JAN 27: Dated minus calendar +3.25 | one-month calendar spread +1.74 | time effect +1.74 to +2.61 | left for physical +0.64 to +1.51
+  FEB 27: Dated minus calendar +2.66 | one-month calendar spread +1.44 | time effect +1.44 to +2.16 | left for physical +0.50 to +1.22
+  MAR 27: Dated minus calendar +2.15 | one-month calendar spread +1.23 | time effect +1.23 to +1.84 | left for physical +0.31 to +0.92
+  APR 27: Dated minus calendar +1.85 | one-month calendar spread +1.17 | time effect +1.17 to +1.76 | left for physical +0.09 to +0.68
+Trade date 2026-11-25
+  DEC 26: Dated minus calendar +6.65 | one-month calendar spread +2.49 | time effect +2.49 to +3.74 | left for physical +2.91 to +4.16
+  JAN 27: Dated minus calendar +4.33 | one-month calendar spread +1.96 | time effect +1.96 to +2.94 | left for physical +1.39 to +2.37
+  FEB 27: Dated minus calendar +3.28 | one-month calendar spread +1.57 | time effect +1.57 to +2.36 | left for physical +0.92 to +1.71
+  MAR 27: Dated minus calendar +2.60 | one-month calendar spread +1.34 | time effect +1.34 to +2.01 | left for physical +0.59 to +1.26
+  APR 27: Dated minus calendar +2.10 | one-month calendar spread +1.27 | time effect +1.27 to +1.91 | left for physical +0.19 to +0.83
+
+Summary for the last trade date: share of the Dated-minus-futures gap that is time, k = 1.0 to 1.5
+  DEC 26: 37% to 56%
+  JAN 27: 45% to 68%
+  FEB 27: 48% to 72%
+  MAR 27: 52% to 77%
+  APR 27: 60% to 91%

@@ -1,0 +1,7 @@
+2026 weekly, ICE front-month future: Chevron moves 0.31% per 1% of Brent (correlation 0.66, r2 0.44, 47 weeks), standard error 0.053; at $210.95 and Brent $95.22 that is $0.69 a share per $1, 95% range $0.46 to $0.92
+2026 weekly, EIA spot (check): Chevron moves 0.21% per 1% of Brent (correlation 0.56, r2 0.32, 48 weeks), standard error 0.045; at $210.95 and Brent $91.80 that is $0.48 a share per $1, 95% range $0.28 to $0.69
+Dec 2027 Brent 85/110 call spread: $4.74 a barrel; sized at 0.69 barrels per share it costs $3.29 a share and pays up to $17.34 a share
+premium in the share price $29.86, 9.1 times the call spread
+oil only: Chevron produced 2495 thousand barrels a day of liquids in 2026, 0.463 barrels a share a year; a year of the 85/110 spread on all of it costs $2.20 a share
+the premium buys 13.6 years of that
+cash sensitivity to $1 Brent per $1 of market cap: Chevron 0.148%, European basket 0.324%; oil-neutral pair: $0.46 of the basket per $1 of Chevron

@@ -1,0 +1,55 @@
+k (crude share of Chevron's half of TCO sales): 2023 0.70, 2024 0.74, 2025 0.75
+
+TCO at Dated -12.26:
+  quarter  Dated   TCO kbd  TCO share  all intl liquids vs Dated  ex-TCO vs Dated
+  2024Q1   83.00     292     35%      -10.48                   -9.53
+  2024Q2   84.64     285     35%       -9.72                   -8.38
+  2024Q3   79.84     284     34%       -9.25                   -7.70
+  2025Q1   75.81     345     42%       -8.12                   -5.14
+  2025Q2   68.01     429     51%       -9.13                   -5.94
+  2025Q3   68.97     436     40%       -5.81                   -1.56
+  2026Q1   80.21     251     26%       -2.71                   +0.61
+  2026Q2  103.28     428     39%       -6.87                   -3.40
+  2026Q3   96.33     402     40%      -10.24                   -8.91
+  ex-TCO averages: 2024Q1-2025Q2 -7.34; 2026Q1 +0.61, Q2 -3.40, Q3 -8.91
+
+TCO at Dated -10.00:
+  quarter  Dated   TCO kbd  TCO share  all intl liquids vs Dated  ex-TCO vs Dated
+  2024Q1   83.00     283     34%      -10.48                  -10.73
+  2024Q2   84.64     276     34%       -9.72                   -9.58
+  2024Q3   79.84     275     33%       -9.25                   -8.88
+  2025Q1   75.81     333     41%       -8.12                   -6.85
+  2025Q2   68.01     413     49%       -9.13                   -8.31
+  2025Q3   68.97     420     38%       -5.81                   -3.21
+  2026Q1   80.21     243     25%       -2.71                   -0.29
+  2026Q2  103.28     417     38%       -6.87                   -4.93
+  2026Q3   96.33     392     39%      -10.24                  -10.39
+  ex-TCO averages: 2024Q1-2025Q2 -8.87; 2026Q1 -0.29, Q2 -4.93, Q3 -10.39
+
+TCO at Dated -15.00:
+  quarter  Dated   TCO kbd  TCO share  all intl liquids vs Dated  ex-TCO vs Dated
+  2024Q1   83.00     304     36%      -10.48                   -7.92
+  2024Q2   84.64     296     36%       -9.72                   -6.75
+  2024Q3   79.84     296     35%       -9.25                   -6.09
+  2025Q1   75.81     360     44%       -8.12                   -2.76
+  2025Q2   68.01     452     53%       -9.13                   -2.48
+  2025Q3   68.97     459     42%       -5.81                   +0.78
+  2026Q1   80.21     261     27%       -2.71                   +1.80
+  2026Q2  103.28     441     40%       -6.87                   -1.37
+  2026Q3   96.33     416     41%      -10.24                   -6.91
+  ex-TCO averages: 2024Q1-2025Q2 -5.20; 2026Q1 +1.80, Q2 -1.37, Q3 -6.91
+
+CRUDE BASIS, TCO at Dated -12.26: pre (2024Q1-2025Q2) all -7.14, ex-TCO -2.53, TCO share 41%-58%
+  2026Q1  TCO share 30%  all -0.09  ex-TCO +5.06
+  2026Q2  TCO share 45%  all -3.90  ex-TCO +3.06
+  2026Q3  TCO share 47%  all -8.04  ex-TCO -4.35
+
+CRUDE BASIS, TCO at Dated -10.00: pre (2024Q1-2025Q2) all -7.14, ex-TCO -4.72, TCO share 39%-56%
+  2026Q1  TCO share 29%  all -0.09  ex-TCO +3.91
+  2026Q2  TCO share 44%  all -3.90  ex-TCO +0.96
+  2026Q3  TCO share 45%  all -8.04  ex-TCO -6.41
+
+CRUDE BASIS, TCO at Dated -15.00: pre (2024Q1-2025Q2) all -7.14, ex-TCO +0.60, TCO share 42%-61%
+  2026Q1  TCO share 31%  all -0.09  ex-TCO +6.60
+  2026Q2  TCO share 47%  all -3.90  ex-TCO +5.88
+  2026Q3  TCO share 48%  all -8.04  ex-TCO -1.56

@@ -1,0 +1,80 @@
+company,series,fit_on,step,w_fit,dgap,actual,err_fit,err_w0,err_w1
+ConocoPhillips,Alaska crude,e22,2025Q1->2025Q2,1.193,0.464,70.87,2.004,2.557,2.093
+ConocoPhillips,Alaska crude,e22,2025Q2->2025Q3,1.193,-0.512,72.72,0.994,0.383,0.895
+ConocoPhillips,Alaska crude,e22,2025Q3->2026Q1,1.193,1.552,81.77,-2.492,-0.64,-2.192
+ConocoPhillips,Alaska crude,e22,2026Q1->2026Q2,1.193,4.051,108.49,2.871,7.703,3.653
+ConocoPhillips,Alaska crude,e22,2026Q2->2026Q3,1.193,-1.507,96.52,-4.735,-6.533,-5.026
+ConocoPhillips,Alaska crude,e26,2021Q1->2021Q2,1.206,0.065,67.87,0.282,0.36,0.295
+ConocoPhillips,Alaska crude,e26,2021Q2->2021Q3,1.206,0.452,72.55,-0.045,0.5,0.048
+ConocoPhillips,Alaska crude,e26,2021Q3->2022Q1,1.206,4.979,95.54,-4.86,1.143,-3.836
+ConocoPhillips,Alaska crude,e26,2022Q1->2022Q2,1.206,-0.649,114.77,6.115,5.333,5.982
+ConocoPhillips,Alaska crude,e26,2022Q2->2022Q3,1.206,1.118,103.9,1.729,3.077,1.959
+ConocoPhillips,EMENA crude,e22,2025Q1->2025Q2,1.317,0.464,67.48,0.536,1.147,0.683
+ConocoPhillips,EMENA crude,e22,2025Q2->2025Q3,1.317,-0.512,69.46,1.187,0.513,1.025
+ConocoPhillips,EMENA crude,e22,2025Q3->2026Q1,1.317,1.552,77.71,-3.484,-1.44,-2.992
+ConocoPhillips,EMENA crude,e22,2026Q1->2026Q2,1.317,4.051,103.26,1.2,6.533,2.483
+ConocoPhillips,EMENA crude,e22,2026Q2->2026Q3,1.317,-1.507,97.25,1.411,-0.573,0.934
+ConocoPhillips,EMENA crude,e26,2021Q1->2021Q2,1.184,0.065,66.34,0.563,0.64,0.575
+ConocoPhillips,EMENA crude,e26,2021Q2->2021Q3,1.184,0.452,72.43,1.375,1.91,1.458
+ConocoPhillips,EMENA crude,e26,2021Q3->2022Q1,1.184,4.979,94.68,-5.491,0.403,-4.576
+ConocoPhillips,EMENA crude,e26,2022Q1->2022Q2,1.184,-0.649,115.61,7.801,7.033,7.682
+ConocoPhillips,EMENA crude,e26,2022Q2->2022Q3,1.184,1.118,102.7,-0.286,1.037,-0.081
+ConocoPhillips,Asia Pacific crude,e22,2025Q1->2025Q2,2.123,0.464,69.65,0.292,1.277,0.813
+ConocoPhillips,Asia Pacific crude,e22,2025Q2->2025Q3,2.123,-0.512,71.72,1.69,0.603,1.115
+ConocoPhillips,Asia Pacific crude,e22,2025Q3->2026Q1,2.123,1.552,81.14,-3.566,-0.27,-1.822
+ConocoPhillips,Asia Pacific crude,e22,2026Q1->2026Q2,2.123,4.051,108.99,0.232,8.833,4.783
+ConocoPhillips,Asia Pacific crude,e22,2026Q2->2026Q3,2.123,-1.507,92.64,-7.712,-10.913,-9.406
+ConocoPhillips,Asia Pacific crude,e26,2021Q1->2021Q2,1.114,0.065,67.72,-0.662,-0.59,-0.655
+ConocoPhillips,Asia Pacific crude,e26,2021Q2->2021Q3,1.114,0.452,74.66,2.256,2.76,2.308
+ConocoPhillips,Asia Pacific crude,e26,2021Q3->2022Q1,1.114,4.979,104.84,2.789,8.333,3.354
+ConocoPhillips,Asia Pacific crude,e26,2022Q1->2022Q2,1.114,-0.649,117.14,-0.874,-1.597,-0.948
+ConocoPhillips,Asia Pacific crude,e26,2022Q2->2022Q3,1.114,1.118,108.99,4.552,5.797,4.679
+BP,Europe liquids,e22,2025Q1->2025Q2,0.68,0.464,64.62,-2.738,-2.423,-2.887
+BP,Europe liquids,e22,2025Q2->2025Q3,0.68,-0.512,69.15,3.411,3.063,3.575
+BP,Europe liquids,e22,2025Q3->2026Q1,0.68,1.552,85.35,5.455,6.51,4.958
+BP,Europe liquids,e22,2026Q1->2026Q2,0.68,4.051,97.49,-9.63,-6.877,-10.927
+BP,Europe liquids,e22,2026Q2->2026Q3,0.68,-1.507,102.74,11.711,10.687,12.194
+BP,Europe liquids,e26,2021Q1->2021Q2,0.855,0.065,69.19,-0.535,-0.48,-0.545
+BP,Europe liquids,e26,2021Q2->2021Q3,0.855,0.452,74.02,0.263,0.65,0.198
+BP,Europe liquids,e26,2021Q3->2022Q1,0.855,4.979,104.41,4.284,8.543,3.564
+BP,Europe liquids,e26,2022Q1->2022Q2,0.855,-0.649,113.92,-3.832,-4.387,-3.738
+BP,Europe liquids,e26,2022Q2->2022Q3,0.855,1.118,94.21,-6.719,-5.763,-6.881
+BP,Rest of World liquids,e22,2025Q1->2025Q2,0.799,0.464,69.69,2.996,3.367,2.903
+BP,Rest of World liquids,e22,2025Q2->2025Q3,0.799,-0.512,67.2,-3.548,-3.957,-3.445
+BP,Rest of World liquids,e22,2025Q3->2026Q1,0.799,1.552,68.74,-9.39,-8.15,-9.702
+BP,Rest of World liquids,e22,2026Q1->2026Q2,0.799,4.051,95.39,4.399,7.633,3.583
+BP,Rest of World liquids,e22,2026Q2->2026Q3,0.799,-1.507,88.04,-0.71,-1.913,-0.406
+BP,Rest of World liquids,e26,2021Q1->2021Q2,-0.382,0.065,64.44,-0.965,-0.99,-1.055
+BP,Rest of World liquids,e26,2021Q2->2021Q3,-0.382,0.452,68.67,0.223,0.05,-0.402
+BP,Rest of World liquids,e26,2021Q3->2022Q1,-0.382,4.979,88.84,0.227,-1.677,-6.656
+BP,Rest of World liquids,e26,2022Q1->2022Q2,-0.382,-0.649,106.77,3.785,4.033,4.682
+BP,Rest of World liquids,e26,2022Q2->2022Q3,-0.382,1.118,101.82,9.424,8.997,7.879
+TotalEnergies,average liquids (consolidated),e22,2025Q1->2025Q2,0.334,0.464,65.6,1.512,1.667,1.203
+TotalEnergies,average liquids (consolidated),e22,2025Q2->2025Q3,0.334,-0.512,66.5,-0.395,-0.567,-0.055
+TotalEnergies,average liquids (consolidated),e22,2025Q3->2026Q1,0.334,1.552,73.7,-3.009,-2.49,-4.042
+TotalEnergies,average liquids (consolidated),e22,2026Q1->2026Q2,0.334,4.051,91.6,-2.472,-1.117,-5.167
+TotalEnergies,average liquids (consolidated),e22,2026Q2->2026Q3,0.334,-1.507,87.1,1.441,0.937,2.444
+TotalEnergies,average liquids (consolidated),e26,2021Q1->2021Q2,-0.597,0.065,62.9,-1.411,-1.45,-1.515
+TotalEnergies,average liquids (consolidated),e26,2021Q2->2021Q3,-0.597,0.452,67.1,0.29,0.02,-0.432
+TotalEnergies,average liquids (consolidated),e26,2021Q3->2022Q1,-0.597,4.979,90.1,4.125,1.153,-3.826
+TotalEnergies,average liquids (consolidated),e26,2022Q1->2022Q2,-0.597,-0.649,102.9,-1.484,-1.097,-0.448
+TotalEnergies,average liquids (consolidated),e26,2022Q2->2022Q3,-0.597,1.118,93.6,5.314,4.647,3.529
+ExxonMobil,non-US crude,e22,2025Q1->2025Q2,0.635,0.464,62.01,1.862,2.157,1.693
+ExxonMobil,non-US crude,e22,2025Q2->2025Q3,0.635,-0.512,62.58,-0.572,-0.897,-0.385
+ExxonMobil,non-US crude,e22,2025Q3->2026Q1,0.635,1.552,69.98,-3.276,-2.29,-3.842
+ExxonMobil,non-US crude,e22,2026Q1->2026Q2,0.635,4.051,92.42,0.85,3.423,-0.627
+ExxonMobil,non-US crude,e22,2026Q2->2026Q3,0.635,-1.507,84.03,-1.996,-2.953,-1.446
+ExxonMobil,non-US crude,e26,2021Q1->2021Q2,0.084,0.065,60.52,-0.845,-0.84,-0.905
+ExxonMobil,non-US crude,e26,2021Q2->2021Q3,0.084,0.452,64.89,0.152,0.19,-0.262
+ExxonMobil,non-US crude,e26,2021Q3->2022Q1,0.084,4.979,89.71,2.556,2.973,-2.006
+ExxonMobil,non-US crude,e26,2022Q1->2022Q2,0.084,-0.649,103.15,-0.402,-0.457,0.192
+ExxonMobil,non-US crude,e26,2022Q2->2022Q3,0.084,1.118,91.42,2.123,2.217,1.099
+Chevron,international liquids,e22,2025Q1->2025Q2,0.234,0.464,58.88,-0.652,-0.543,-1.007
+Chevron,international liquids,e22,2025Q3->2026Q1,0.234,1.552,77.5,4.286,4.65,3.098
+Chevron,international liquids,e22,2026Q1->2026Q2,0.234,4.051,96.41,-1.056,-0.107,-4.157
+Chevron,international liquids,e22,2026Q2->2026Q3,0.234,-1.507,86.09,-4.53,-4.883,-3.376
+Chevron,international liquids,e26,2021Q1->2021Q2,0.328,0.065,62.12,-1.471,-1.45,-1.515
+Chevron,international liquids,e26,2021Q2->2021Q3,0.328,0.452,67.92,1.471,1.62,1.168
+Chevron,international liquids,e26,2021Q3->2022Q1,0.328,4.979,93.31,1.908,3.543,-1.436
+Chevron,international liquids,e26,2022Q1->2022Q2,0.328,-0.649,102.3,-4.694,-4.907,-4.258
+Chevron,international liquids,e26,2022Q2->2022Q3,0.328,1.118,89.14,0.42,0.787,-0.331

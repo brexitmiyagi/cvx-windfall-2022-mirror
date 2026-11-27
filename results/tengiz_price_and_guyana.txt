@@ -1,0 +1,11 @@
+KEBCO (CPC export blend) minus Dated, Platts via KazMunayGas:
+  3M 2025: KEBCO $76.67 vs Dated $75.73 -> +0.94
+  3M 2026: KEBCO $81.11 vs Dated $81.13 -> -0.02
+  6M 2025: KEBCO $72.83 vs Dated $71.87 -> +0.96
+  6M 2026: KEBCO $92.44 vs Dated $92.31 -> +0.13
+  Q2 2026 implied (H1 x2 - Q1, equal weights): about +0.28
+
+Guyana profit oil per cargo (~1m barrels) vs EIA Brent spot:
+  Q1 2026: $66.67 a barrel; vs same-quarter Dated $80.21 (-13.54); vs one-month-earlier window $66.68 (-0.00)
+  Q2 2026: $102.52 a barrel; vs same-quarter Dated $103.28 (-0.76); vs one-month-earlier window $109.19 (-6.67)
+  Cargo sizes are approximate and the payment lag isn't published, so this brackets Guyana near Dated; it can't date it.

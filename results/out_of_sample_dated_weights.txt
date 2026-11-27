@@ -1,0 +1,26 @@
+
+FIT ON 2021-22, FORECAST 2025-26 BLIND  (RMS error, $/bbl; win = fitted weight beats BOTH no-fit rules on that step)
+  company         series                              w_fit steps  fitted     w=0     w=1   wins
+  ConocoPhillips  Alaska crude                         1.19     5    2.89    4.67    3.12   3/5   beats w=0 3/5
+  ConocoPhillips  EMENA crude                          1.32     5    1.86    3.05    1.87   2/5   beats w=0 2/5
+  ConocoPhillips  Asia Pacific crude                   2.12     5    3.88    6.31    4.83   3/5   beats w=0 3/5
+  BP              Europe liquids                       0.68     5    7.47    6.62    7.92   0/5   beats w=0 1/5
+  BP              Rest of World liquids                0.80     5    5.09    5.57    5.05   0/5   beats w=0 4/5
+  TotalEnergies   average liquids (consolidated)       0.33     5    1.98    1.51    3.18   0/5   beats w=0 2/5
+  ExxonMobil      non-US crude                         0.64     5    1.96    2.50    2.01   0/5   beats w=0 4/5
+  Chevron         international liquids                0.23     4    3.18    3.38    3.13   0/4   beats w=0 2/4
+  ALL LINES: fitted 3.99 | w=0 4.58 | w=1 4.34 over 39 steps; steps where the gap moved $2+: fitted 4.03 | w=0 6.11 | w=1 5.23 (8 steps)
+  ConocoPhillips lines: fitted 2.99 | w=0 4.86 | w=1 3.49 (15 steps)   other lines: fitted 4.51 | w=0 4.39 | w=1 4.79 (24 steps)
+
+REVERSE: FIT ON 2025-26, FORECAST 2021-22  (RMS error, $/bbl; win = fitted weight beats BOTH no-fit rules on that step)
+  company         series                              w_fit steps  fitted     w=0     w=1   wins
+  ConocoPhillips  Alaska crude                         1.21     5    3.58    2.81    3.30   3/5   beats w=0 3/5
+  ConocoPhillips  EMENA crude                          1.18     5    4.32    3.31    4.06   2/5   beats w=0 3/5
+  ConocoPhillips  Asia Pacific crude                   1.11     5    2.64    4.77    2.82   4/5   beats w=0 4/5
+  BP              Europe liquids                       0.86     5    3.96    5.02    3.86   0/5   beats w=0 3/5
+  BP              Rest of World liquids               -0.38     5    4.56    4.49    5.09   3/5   beats w=0 3/5
+  TotalEnergies   average liquids (consolidated)      -0.60     5    3.15    2.29    2.44   1/5   beats w=0 1/5
+  ExxonMobil      non-US crude                         0.08     5    1.55    1.71    1.11   1/5   beats w=0 4/5
+  Chevron         international liquids                0.33     5    2.46    2.90    2.19   0/5   beats w=0 4/5
+  ALL LINES: fitted 3.42 | w=0 3.60 | w=1 3.32 over 40 steps; steps where the gap moved $2+: fitted 3.66 | w=0 4.60 | w=1 3.95 (8 steps)
+  ConocoPhillips lines: fitted 3.58 | w=0 3.72 | w=1 3.43 (15 steps)   other lines: fitted 3.31 | w=0 3.52 | w=1 3.25 (25 steps)

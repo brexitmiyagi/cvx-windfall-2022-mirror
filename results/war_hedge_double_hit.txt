@@ -1,0 +1,11 @@
+cost of equity that makes $210.95 fair at the curve: 6.28%, which is a beta of 0.33 on a 4.41% premium
+war-hedge beta, 60 months (0.47 raw)     cost of equity 6.92%: fair value at the curve $188.91 (-10.5% vs price)
+my house rate (0.642 adjusted)           cost of equity 7.68%: fair value at the curve $168.16 (-20.3% vs price)
+long-run beta 2011-2026                  cost of equity 9.00%: fair value at the curve $141.50 (-32.9% vs price)
+beta of 1.0                              cost of equity 9.26%: fair value at the curve $137.16 (-35.0% vs price)
+
+the double hit, per share:
+  2026 oil and cracks held flat, war-hedge beta: $368.86
+  oil and cracks move to the curve, same beta: $188.91 (oil leg -179.96)
+  beta goes back to 0.94 as well: $141.50 (rate leg -47.40)
+  price $210.95

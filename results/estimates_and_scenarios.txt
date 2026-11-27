@@ -1,0 +1,33 @@
+ESTIMATES at the CME strip (diluted shares 1.97bn held flat; no buyback shrink assumed)
+  year   Brent   EPS    consensus EPS   cash flow/share   FCF $bn   FCF yield at $213.60
+  2026   actual+Q4  $18.03   $18.40           $30.33            41.9      10.0%
+  2027   83.58      $14.73   $16.50           $27.02            33.2      7.9%
+  2028   73.89      $9.76   $13.13           $22.05            24.8      5.9%
+  2026 consensus = 9M actual $12.75 + Q4 consensus $5.65. I could not source a free consensus for cash flow per share or FCF.
+
+BUYBACK COVERAGE (dividend $14.0bn a year; buyback pace $10-12bn):
+  2026: FCF after dividend $27.9bn -> covers 2.3x-2.8x; with Tengiz loan cash ($2.0bn) 2.5x-3.0x
+  2027: FCF after dividend $19.2bn -> covers 1.6x-1.9x; with Tengiz loan cash ($1.5bn) 1.7x-2.1x
+  2028: FCF after dividend $10.8bn -> covers 0.9x-1.1x; with Tengiz loan cash ($0.0bn) 0.9x-1.1x
+
+Chevron capex history ($bn): 2016 18.1, 2017 13.4, 2018 13.8, 2019 14.1, 2020 8.9, 2021 8.1
+
+SCENARIOS (December 2028 Brent from CME options; whole curve shifted to match; 7.0%% cost of equity):
+  flat capex below $70 (old rule)
+    Bear  weight 25%  Dec-2028 Brent $55 (25th percentile)  target ~$100  return with dividend -50%
+    Base  weight 50%  Dec-2028 Brent $71 (50th percentile)  target ~$195  return with dividend -5%
+    Bull  weight 25%  Dec-2028 Brent $87 (75th percentile)  target ~$280  return with dividend +35%
+    three-point weighted ~$195; full-distribution target $204.29
+  capex falls to $14bn at $50 (current rule)
+    Bear  weight 25%  Dec-2028 Brent $55 (25th percentile)  target ~$125  return with dividend -38%
+    Base  weight 50%  Dec-2028 Brent $71 (50th percentile)  target ~$195  return with dividend -5%
+    Bull  weight 25%  Dec-2028 Brent $87 (75th percentile)  target ~$280  return with dividend +35%
+    three-point weighted ~$200; full-distribution target $212.04
+
+PEERS: (cash from operations before working capital - capex), 9M 2026 annualised, per US listing
+  CVX  price $213.60  FCF $41.0bn  per listing $20.84  yield 9.8%  Dated weight: 0.26
+  XOM  price $161.16  FCF $52.5bn  per listing $12.87  yield 8.0%  Dated weight: 0.42
+  COP  price $137.27  FCF $14.2bn  per listing $11.70  yield 8.5%  Dated weight: 1.72, 1.26, 1.20
+  SHEL price $95.01  FCF $55.4bn  per listing $19.73  yield 20.8%  Dated weight: not published
+  TTE  price $85.48  FCF $27.6bn  per listing $12.53  yield 14.7%  Dated weight: -0.04
+  Chevron here is nine months annualised (9.8%-type figure); the estimates table adds my Q4 for full-year 2026E.

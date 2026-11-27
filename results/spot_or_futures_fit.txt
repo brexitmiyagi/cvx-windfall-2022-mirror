@@ -1,0 +1,19 @@
+international liquids realisation minus each price ($/bbl):
+  2023Q1: realised 68.89, spot 81.07, future 81.91 -> vs spot -12.18, vs future -13.02
+  2023Q2: realised 68.06, spot 77.99, future 77.94 -> vs spot -9.93, vs future -9.88
+  2023Q3: realised 75.64, spot 86.65, future 85.00 -> vs spot -11.01, vs future -9.36
+  2024Q1: realised 72.52, spot 82.92, future 81.20 -> vs spot -10.40, vs future -8.68
+  2024Q2: realised 74.92, spot 84.68, future 84.79 -> vs spot -9.76, vs future -9.87
+  2024Q3: realised 70.59, spot 80.01, future 78.42 -> vs spot -9.42, vs future -7.83
+  2025Q1: realised 67.69, spot 75.87, future 74.79 -> vs spot -8.18, vs future -7.10
+  2025Q2: realised 58.88, spot 68.07, future 66.52 -> vs spot -9.19, vs future -7.64
+  2025Q3: realised 63.16, spot 69.03, future 67.99 -> vs spot -5.87, vs future -4.83
+  2026Q1: realised 77.50, spot 80.72, future 77.68 -> vs spot -3.22, vs future -0.18
+  2026Q2: realised 96.41, spot 102.63, future 96.70 -> vs spot -6.22, vs future -0.29
+  2026Q3: realised 86.09, spot 96.30, future 91.26 -> vs spot -10.21, vs future -5.17
+2023-2025: vs spot mean -9.55 (sd 1.79), vs future mean -8.69 (sd 2.27)
+2026:      vs spot mean -6.55, vs future mean -1.88
+all quarters: sd vs spot 2.53, sd vs future 3.84
+2026 change in the discount: to spot +3.00, to the future +6.81; average 2026 spot-future gap +4.67
+fit on EIA spot (base)     Brent slope 0.193, crack 0.056, r2 0.74 -> fair value $186.55, target $207.64, return +1.8% (25 Nov) / +0.5% (27 Nov close $213.60): SELL
+fit on front-month future  Brent slope 0.200, crack 0.065, r2 0.72 -> fair value $201.08, target $222.84, return +9.0% (25 Nov) / +7.7% (27 Nov close $213.60): HOLD

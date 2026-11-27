@@ -1,0 +1,5 @@
+9M segment earnings ($m): upstream 9787 -> 17789 (+8002), downstream 2199 -> 8982 (+6783)
+downstream share of the upstream+downstream increase: 45.9%
+2027 strip: Brent 83.58 vs 2026 95.84 (-13%), crack 44.75 vs 2026 54.72 (-18%)
+2028 strip: Brent 73.89 vs 2026 95.84 (-23%), crack 35.25 vs 2026 54.72 (-36%)
+2026 -> 2028 earnings drop in my fit: Brent $10.1bn, crack $8.6bn; refining share 46%

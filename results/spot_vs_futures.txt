@@ -1,0 +1,20 @@
+monthly spot minus front-month future, 2015-2021: mean -0.72, typical range -2.21 to +0.74 (5th-95th percentile)
+  2022-03: +9.52
+  2022-04: -0.40
+  2022-05: +4.78
+  2022-06: +9.61
+  2022-07: +11.85
+2022 widest month: 2022-07 +11.85
+  2026-01: spot 66.60, future 64.49, spread +2.11
+  2026-02: spot 70.89, future 69.31, spread +1.58
+  2026-03: spot 103.13, future 99.24, spread +3.89
+  2026-04: spot 117.29, future 102.20, spread +15.09
+  2026-05: spot 107.14, future 103.76, spread +3.38
+  2026-06: spot 85.40, future 84.13, spread +1.27
+  2026-07: spot 83.76, future 84.23, spread -0.47
+  2026-08: spot 91.08, future 87.97, spread +3.11
+  2026-09: spot 114.16, future 101.58, spread +12.58
+  2026-10: spot 123.93, future 108.10, spread +15.83
+  2026-11: spot 95.04, future 94.70, spread +0.34
+2026 daily: widest 2026-04-07 spot 138.21 vs future 94.60, +43.61; 30 Sep +19.08; latest 2026-11-24 +1.74
+days in 2026 with spot more than $10 over the future: 45 of 227

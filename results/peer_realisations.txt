@@ -1,0 +1,11 @@
+       company                                            series         window  real_pre  real_2026  chg_real  chg_spot  chg_fut  vs_spot  vs_fut  captured_pct
+       Chevron                             international liquids   9M25 to 9M26     63.19      87.04     23.85     22.34    18.78     1.51    5.07        142.30
+ConocoPhillips                    EMENA crude oil (consolidated)   9M25 to 9M26     70.76      93.33     22.57     22.34    18.78     0.23    3.79        106.41
+ConocoPhillips                                  Alaska crude oil   9M25 to 9M26     73.50      95.17     21.67     22.34    18.78    -0.67    2.89         81.16
+ConocoPhillips             Asia Pacific crude oil (consolidated)   9M25 to 9M26     72.51      94.61     22.10     22.34    18.78    -0.24    3.32         93.22
+            BP                                    Europe liquids   9M25 to 9M26     69.81      94.59     24.78     22.34    18.78     2.44    6.00        168.43
+            BP                             Rest of World liquids   9M25 to 9M26     70.36      84.26     13.90     22.34    18.78    -8.44   -4.88       -136.87
+ TotalEnergies average liquids price (consolidated subsidiaries)   9M25 to 9M26     67.90      83.90     16.00     22.34    18.78    -6.34   -2.78        -77.95
+    ExxonMobil                                      non-US crude 4Q25 to 1-3Q26     57.46      82.14     24.68     29.64    25.60    -4.96   -0.92        -22.74
+
+benchmarks: 9M25 spot 70.93 future 69.77; 9M26 spot 93.27 future 88.55; 4Q25 spot 63.63 future 62.94; 1-3Q26 spot 93.27 future 88.55

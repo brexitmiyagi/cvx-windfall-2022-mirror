@@ -1,0 +1,19 @@
+{'ticker': 'COP', 'cash_per_share_change_pct': -5.1, 'price_change_pct': 19.9, 'p_cash_2022': 4.29, 'p_cash_2026': 5.42, 'multiple_change_pct': 26.4, 'mcap_bn': 163.5, 'fcf_yield_run_rate_pct': 8.7, 'slope_bn_per_dollar': 0.418, 'fit_r2': 0.93, 'implied_brent': 85.4, 'implied_brent_on_reported_cash': 88.0}
+{'ticker': 'XOM', 'cash_per_share_change_pct': 2.0, 'price_change_pct': 74.3, 'p_cash_2022': 4.63, 'p_cash_2026': 7.92, 'multiple_change_pct': 71.0, 'mcap_bn': 659.5, 'fcf_yield_run_rate_pct': 8.0, 'slope_bn_per_dollar': 0.973, 'fit_r2': 0.91, 'implied_brent': 84.5, 'implied_brent_on_reported_cash': 86.7}
+{'ticker': 'CVX', 'cash_per_share_change_pct': 18.9, 'price_change_pct': 22.7, 'p_cash_2022': 6.22, 'p_cash_2026': 6.42, 'multiple_change_pct': 3.2, 'mcap_bn': 415.3, 'fcf_yield_run_rate_pct': 9.9, 'slope_bn_per_dollar': 0.613, 'fit_r2': 0.96, 'implied_brent': 71.5, 'implied_brent_on_reported_cash': 76.3}
+{'ticker': 'TTE', 'cash_per_share_change_pct': -1.6, 'price_change_pct': 60.8, 'p_cash_2022': 2.77, 'p_cash_2026': 4.52, 'multiple_change_pct': 63.3, 'mcap_bn': 188.5, 'fcf_yield_run_rate_pct': 12.3, 'slope_bn_per_dollar': 0.53, 'fit_r2': 0.92, 'implied_brent': 73.3, 'implied_brent_on_reported_cash': 75.9}
+{'ticker': 'SHEL', 'cash_per_share_change_pct': 20.9, 'price_change_pct': 60.1, 'p_cash_2022': 2.54, 'p_cash_2026': 3.37, 'multiple_change_pct': 32.4, 'mcap_bn': 264.3, 'fcf_yield_run_rate_pct': 19.3, 'slope_bn_per_dollar': 0.721, 'fit_r2': 0.91, 'implied_brent': 46.7, 'implied_brent_on_reported_cash': 56.3}
+{'ticker': 'BP', 'cash_per_share_change_pct': 81.0, 'price_change_pct': 38.7, 'p_cash_2022': 3.04, 'p_cash_2026': 2.33, 'multiple_change_pct': -23.4, 'mcap_bn': 111.2, 'fcf_yield_run_rate_pct': 30.8, 'slope_bn_per_dollar': 0.465, 'fit_r2': 0.94, 'implied_brent': 35.4, 'implied_brent_on_reported_cash': 53.9}
+Brent averaged $105.00 in Jan-Sep 2022 and $93.15 in Jan-Sep 2026
+average implied Brent: US three $80.5, European three $51.8, gap $28.7
+average P/cash: US 2022 5.05x -> 2026 6.59x; Europe 2.78x -> 3.41x
+Required free cash yield used for implied Brent: 6.68%
+
+Anchored on 2025 reported operating cash instead of the 2026 run-rate:
+  COP: implied Brent $77.0 (2025 cash $19.8bn)
+  XOM: implied Brent $88.7 (2025 cash $52.0bn)
+  CVX: implied Brent $86.5 (2025 cash $33.9bn)
+  TTE: implied Brent $74.8 (2025 cash $27.3bn)
+  SHEL: implied Brent $62.6 (2025 cash $42.9bn)
+  BP: implied Brent $59.1 (2025 cash $24.5bn)
+  average US three $84.0, European three $65.5, gap $18.5

@@ -1,0 +1,4 @@
+pre-war beta 0.53 -> cost of equity 7.19%, fair value at the curve $181.09; premium over it $29.86 a share, $58.7bn
+one year of at-the-money calls on all of Chevron's production: 0.737 boe a share x $9.17 = $6.76 a share
+the premium buys that cover for 4.4 years
+at my house rate the premium is $42.79, 6.3 years of cover

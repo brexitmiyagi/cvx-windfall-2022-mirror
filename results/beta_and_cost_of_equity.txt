@@ -1,0 +1,4 @@
+monthly returns 60, beta 0.47; 10y 4.85%; cost of equity at measured beta 6.90%, at beta 1.0 9.26%
+note: closes are not dividend-adjusted, which nudges beta slightly
+adjusted beta 0.642; house cost of equity 7.68%
+with the 10-year-average cash yield premium (5.81%) instead of 4.41%: 8.58%

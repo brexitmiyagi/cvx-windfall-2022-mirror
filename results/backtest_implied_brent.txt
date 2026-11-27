@@ -1,0 +1,48 @@
+34 company-years with a full next-year return (2012 to 2024 signals)
+CVX 2012 implied 109.6 brent 111.63 gap -2.0 next yr vs SPY -18.8
+CVX 2013 implied 143.8 brent 108.56 gap 35.2 next yr vs SPY -16.8
+CVX 2014 implied 128.8 brent 98.97 gap 29.8 next yr vs SPY -12.6
+CVX 2015 implied 107.5 brent 52.32 gap 55.2 next yr vs SPY 12.5
+CVX 2016 implied 81.6 brent 43.64 gap 37.9 next yr vs SPY -11.6
+CVX 2017 implied 68.8 brent 54.13 gap 14.6 next yr vs SPY 6.2
+CVX 2018 implied 65.7 brent 71.34 gap -5.6 next yr vs SPY -24.9
+CVX 2019 implied 62.6 brent 64.3 gap -1.7 next yr vs SPY -13.2
+CVX 2020 implied 37.7 brent 41.96 gap -4.2 next yr vs SPY 29.8
+CVX 2021 implied 43.3 brent 70.86 gap -27.5 next yr vs SPY 25.2
+CVX 2022 implied 86.3 brent 100.93 gap -14.7 next yr vs SPY -24.4
+CVX 2023 implied 85.7 brent 82.49 gap 3.2 next yr vs SPY -8.1
+CVX 2024 implied 88.4 brent 80.52 gap 7.9 next yr vs SPY 5.3
+CVX 2025 implied 95.1 brent 69.14 gap 25.9 next yr vs SPY None
+XOM 2012 implied 84.8 brent 111.63 gap -26.9 next yr vs SPY -11.8
+XOM 2013 implied 109.1 brent 108.56 gap 0.6 next yr vs SPY -17.9
+XOM 2014 implied 91.7 brent 98.97 gap -7.3 next yr vs SPY -0.0
+XOM 2015 implied 69.0 brent 52.32 gap 16.7 next yr vs SPY -15.8
+XOM 2016 implied 55.1 brent 43.64 gap 11.5 next yr vs SPY -17.3
+XOM 2017 implied 51.7 brent 54.13 gap -2.4 next yr vs SPY 4.0
+XOM 2018 implied 57.7 brent 71.34 gap -13.7 next yr vs SPY -36.8
+XOM 2019 implied 65.6 brent 64.3 gap 1.3 next yr vs SPY -12.5
+XOM 2020 implied 40.7 brent 41.96 gap -1.2 next yr vs SPY 30.8
+XOM 2021 implied 35.8 brent 70.86 gap -35.0 next yr vs SPY 57.5
+XOM 2022 implied 80.6 brent 100.93 gap -20.3 next yr vs SPY -24.3
+XOM 2023 implied 80.4 brent 82.49 gap -2.1 next yr vs SPY -7.0
+XOM 2024 implied 96.8 brent 80.52 gap 16.2 next yr vs SPY 21.3
+XOM 2025 implied 103.8 brent 69.14 gap 34.7 next yr vs SPY None
+COP 2017 implied 55.4 brent 54.13 gap 1.2 next yr vs SPY 21.5
+COP 2018 implied 69.0 brent 71.34 gap -2.4 next yr vs SPY -32.5
+COP 2019 implied 62.8 brent 64.3 gap -1.5 next yr vs SPY -14.4
+COP 2020 implied 44.6 brent 41.96 gap 2.7 next yr vs SPY 61.9
+COP 2021 implied 54.6 brent 70.86 gap -16.2 next yr vs SPY 24.4
+COP 2022 implied 102.0 brent 100.93 gap 1.1 next yr vs SPY -13.0
+COP 2023 implied 102.2 brent 82.49 gap 19.8 next yr vs SPY -23.5
+COP 2024 implied 105.1 brent 80.52 gap 24.6 next yr vs SPY 1.3
+COP 2025 implied 99.8 brent 69.14 gap 30.6 next yr vs SPY None
+Spearman rank correlation, gap vs next-year excess return: 0.02 (n=34)
+gap below -10: n=7, average next-year excess 1.4%, median -11.8%, lagged SPY 4 of 7
+gap -10 to 0: n=10, average next-year excess -4.6%, median -7.0%, lagged SPY 6 of 10
+gap 0 to +10: n=7, average next-year excess 5.3%, median -8.1%, lagged SPY 4 of 7
+gap above +10: n=10, average next-year excess -5.6%, median -11.6%, lagged SPY 6 of 10
+2-year: Spearman 0.13 (n=31); gap >= +10 averaged -15.4% vs SPY (n=8), gap < 0 averaged -2.2% (n=17)
+3-year: Spearman -0.06 (n=28); gap >= +10 averaged -22.8% vs SPY (n=7), gap < 0 averaged -3.7% (n=16)
+CVX 2025 reading: gap +25.9, since end-February 2026 vs SPY +10.1%
+XOM 2025 reading: gap +34.7, since end-February 2026 vs SPY +0.4%
+COP 2025 reading: gap +30.6, since end-February 2026 vs SPY +15.4%

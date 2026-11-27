@@ -1,0 +1,13 @@
+signals 123, with a full 12-month outcome 111, from 2013Q3 to 2025Q3
+vs ttm_brent: n=111, Spearman +0.03; gap >= +10: n=31, avg +1.2%, median +1.3%; gap < 0: n=56, avg +5.7%, median -8.7%
+vs spot     : n=111, Spearman -0.14; gap >= +10: n=38, avg -1.5%, median -3.1%; gap < 0: n=53, avg +9.7%, median -8.8%
+vs fwd      : n=96, Spearman -0.29; gap >= +10: n=24, avg -10.6%, median -12.1%; gap < 0: n=50, avg +12.6%, median -7.6%
+relative: most stretched minus least stretched, next 12 months: 26 quarters, average +4.3 points, median +4.0, most stretched did worse in 8 of 26
+latest (2026Q3) COP: implied $99.0 vs trailing Brent $85.8, spot $115.9
+latest (2026Q3) CVX: implied $120.7 vs trailing Brent $85.8, spot $115.9
+latest (2026Q3) XOM: implied $125.5 vs trailing Brent $85.8, spot $115.9
+vs forward, Q1 only: n=24, Spearman -0.14, gap >= +10 n=8 avg -9.0%
+vs forward, Q2 only: n=24, Spearman -0.09, gap >= +10 n=4 avg -7.0%
+vs forward, Q3 only: n=23, Spearman -0.20, gap >= +10 n=4 avg -6.8%
+vs forward, Q4 only: n=25, Spearman -0.61, gap >= +10 n=8 avg -15.8%
+year-shuffle test vs forward: Spearman -0.29; share of shuffles at least as negative: 12.1%

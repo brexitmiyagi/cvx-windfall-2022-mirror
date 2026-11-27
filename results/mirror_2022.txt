@@ -1,0 +1,23 @@
+Nine months to 30 Sep          2022        2026
+2022: CFFO $37.10bn, capex $8.14bn, FCF $28.96bn, shares 1933.6m, FCF/share $14.98, Brent avg $105.00, close 30 Sep $143.67, price/annualised FCF per share 7.2x, 10y 3.83%
+2026: CFFO $41.16bn, capex $12.61bn, FCF $28.55bn, shares 1965.4m, FCF/share $14.53, Brent avg $93.15, close 30 Sep $204.21, price/annualised FCF per share 10.5x, 10y 5.29%
+
+Full years: shareholder payouts as a share of operating cash flow
+2022: CFFO $49.60bn, FCF $37.63bn, buybacks $11.26bn, dividends $10.97bn, payout 44.8% of CFFO, Brent $100.93
+2023: CFFO $35.61bn, FCF $19.78bn, buybacks $14.94bn, dividends $11.34bn, payout 73.8% of CFFO, Brent $82.49
+2024: CFFO $31.49bn, FCF $15.04bn, buybacks $15.23bn, dividends $11.80bn, payout 85.8% of CFFO, Brent $80.52
+2025: CFFO $33.94bn, FCF $16.59bn, buybacks $12.08bn, dividends $12.75bn, payout 73.2% of CFFO, Brent $69.14
+2026 9M: CFFO $41.16bn, buybacks $8.08bn, dividends $10.51bn, payout 45.2% of CFFO
+2026 Q3 alone: CFFO $16.01bn, buybacks $2.50bn, dividends $3.48bn, payout 37.4%
+
+What came after 2022: close 30 Dec 2022 $179.49, 29 Dec 2023 $149.16
+
+Free cash flow yield on the same definition (CFFO less capex), avg SA closes, shares = adjusted earnings / adjusted EPS:
+2023: FCF $19.78bn / (1881m x $160.15) = 6.6%
+2024: FCF $15.04bn / (1817m x $153.07) = 5.4%
+2025: FCF $16.59bn / (1855m x $151.17) = 5.9%
+
+Share prices on capital allocation:
+2023 program to 30 Sep 2026: $46.5bn for 294m shares = $158.16 a share (10-Q)
+Q3 2026 buybacks: $2.5bn for 12.9m shares = $193.80 a share (10-Q)
+Hess closing 18 Jul 2025: 301.25m CVX shares issued; CVX closed that day at $150.04 (Seeking Alpha) = $45.2bn of stock

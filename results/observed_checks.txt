@@ -1,0 +1,9 @@
+Tengiz, Chevron share, calibrated to the 2025 10-K (factor 0.943):
+  H1 2026 from ministry 342 kbd vs my backed-out figure 340 kbd (Q1 251, Q2 428, day-weighted)
+  Q3 2026 from ministry (10.1 Mt) 409 kbd vs my backed-out figure 402 kbd
+  Q3 2026 without Tengiz (ministry volume, Tengiz at Dated -12.26): -8.87 vs Dated
+  Q3 2026 without Tengiz (ministry volume, Tengiz at Dated -10.00): -10.41 vs Dated
+  Q3 2026 without Tengiz (ministry volume, Tengiz at Dated -15.00): -7.00 vs Dated
+
+Guyana Q1 2026: $66.67m per ~1m-barrel cargo, about $66.67 a barrel; Dated Dec 2025-Feb 2026 averaged $66.68, Jan-Mar 2026 $80.21
+  Cargo sizes are "approximately" 1m barrels, so this is a rough check, not a price.

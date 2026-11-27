@@ -1,0 +1,18 @@
+TCO loan principal: 2022 $4500m, 2023 $4500m, 2024 $4500m, 2025 $3500m
+Principal repaid in 2025: $1000m (net affiliate loan inflow $778m, "mainly" TCO)
+First nine months of 2026: gross affiliate loan repayments $2064m, net $1971m, "mainly" TCO
+TCO loan left at 30 September 2026: about $1436m if all the gross repayments were TCO, $2022m if three quarters of the net was
+At the 2026 pace ($2752m a year) the loan is repaid in 0.5 to 0.7 more years
+
+Cash from all equity affiliates, first nine months of 2026: dividends $5764m (income $4967m) plus loan repayments $1971m = $7735m
+Loan repayments were 25% of that, and sit below the operating line
+
+In my valuation: the bottom-up model builds cash from earnings plus depreciation less capex, so loan principal is not in it.
+The remaining balance (about $1436m to $2022m) is worth $0.73 to $1.03 a share, undiscounted, on 1969m shares.
+
+Confirmed TCO repayments: 2025Q3 $1000m, 2026Q1 $1000m, 2026Q3 $1000m; balance left on that basis: $1500m
+(10-K check: $4,500m end-2024 less the Q3 2025 $1,000m = $3,500m end-2025, which matches the filing.)
+TCO loan principal in Chevron's 9M 2026 adjusted free cash flow: $2000m of $33803m (5.9%)
+Bridge, TCO loan principal inside adjusted free cash flow: 2026 $2,000m (guided), 2027 at most $1500m (the balance; timing not guided), 2028 $0m
+Step-down 2026 to 2028: $2,000m, against a $10,000m-$12,000m buyback pace = 17% to 20% of it
+Not in the filings: whether TCO cash that stops going to the loan comes back as dividends (Chevron owns 50%), and whether other partners lent too.

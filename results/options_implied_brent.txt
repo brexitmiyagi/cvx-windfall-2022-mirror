@@ -1,0 +1,29 @@
+LOZ27: WTI future $72.06, 107 out-of-the-money settlements, at-the-money implied vol 33.6%, Brent-WTI spread $5.07
+   P(Brent below $50) = 11.7%
+   P(Brent below $55) = 16.9%
+   P(Brent below $60) = 23.5%
+   P(Brent below $65) = 31.4%
+   P(Brent below $70) = 40.2%
+   P(Brent below $75) = 49.5%
+   P(Brent below $80) = 58.5%
+   P(Brent below $85) = 66.8%
+   P(Brent below $90) = 74.0%
+   P(Brent below $100) = 85.0%
+   P(Brent below $110) = 91.6%
+LOZ28: WTI future $67.68, 37 out-of-the-money settlements, at-the-money implied vol 27.0%, Brent-WTI spread $4.44
+   P(Brent below $50) = 18.8%
+   P(Brent below $55) = 24.5%
+   P(Brent below $60) = 31.4%
+   P(Brent below $65) = 39.2%
+   P(Brent below $70) = 47.7%
+   P(Brent below $75) = 56.3%
+   P(Brent below $80) = 64.6%
+   P(Brent below $85) = 72.1%
+   P(Brent below $90) = 78.5%
+   P(Brent below $100) = 87.9%
+   P(Brent below $110) = 93.5%
+Dec 2028 Brent bear (under $62.50): 35.2%
+Dec 2028 Brent middle ($62.50 to $80): 29.4%
+Dec 2028 Brent bull (over $80): 35.4%
+mean of the Dec 2028 Brent distribution from the grid: $71.97 (futures $72.12)
+Dec 2028 Brent above $80: 35.4%, above $100: 12.1%

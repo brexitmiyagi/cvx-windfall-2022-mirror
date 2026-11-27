@@ -1,0 +1,10 @@
+price-implied 6.28%                      fair value $211.14, 12-month target $220.86 (+8.1%), with Chevron's plan $255.59 (+24.5%)
+Chevron's own 2016-2025 median 7.00%     fair value $186.55, 12-month target $207.64 (+1.8%), with Chevron's plan $239.46 (+16.9%)
+CAPM 7.68%                               fair value $168.16, 12-month target $197.75 (-2.9%), with Chevron's plan $227.40 (+11.2%)
+
+base: 12-month target $207.64, return 1.8% with the dividend
+BUY needs the target at $229.14: 68% of Chevron's plan
+HOLD levels: SELL above $223.51 (where even the price-implied rate gives under 2%), BUY below $191.75 (12% on the base)
+downside: pre-war beta 0.53 (7.19%) and Dec 2028 Brent at the options market's 25th percentile ($55.38): target $105.02 (-46.8%); the market puts 25% on oil at or below that
+upside: price-implied rate, Chevron delivers its plan, Brent at the 75th percentile ($87.16): target $339.45 (+64.3%)
+flat Brent from 2027 that makes $210.95 fair at 7.00%: $74.83

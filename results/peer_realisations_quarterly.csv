@@ -1,0 +1,9 @@
+company,series,includes,steadiest,sd_spot,sd_spot_lag,sd_fut,sd_fut_lag,disc_spot_2025,disc_spot_2026,disc_fut_2025,disc_fut_2026,captured_pct,disc_best_2026,sd_best
+ConocoPhillips,Alaska crude,crude only,spot,1.91,6.18,3.38,5.7,2.41,2.31,3.58,7.0,96.15,2.31,1.91
+ConocoPhillips,EMENA crude,crude only,spot,1.24,7.01,3.02,6.11,-0.42,-0.53,0.73,4.21,97.45,-0.53,1.24
+ConocoPhillips,Asia Pacific crude,crude only,spot,3.06,5.6,4.02,5.41,1.71,1.13,2.87,5.87,84.05,1.13,3.06
+BP,Europe liquids,"crude, condensate and NGLs",spot,4.73,11.9,5.13,10.69,-1.24,1.92,-0.07,6.65,188.63,1.92,4.73
+BP,Rest of World liquids,"crude, condensate and NGLs",future lagged 1m,5.1,5.96,4.04,3.72,-0.44,-9.21,0.73,-4.49,-146.32,-0.04,3.72
+TotalEnergies,average liquids (consolidated),"crude, condensate and NGLs",future,3.85,8.06,1.64,6.14,-2.83,-9.14,-1.67,-4.41,-77.01,-4.41,1.64
+ExxonMobil,non-US crude,crude (XOM label),future,2.58,6.62,1.44,5.09,-6.69,-11.13,-5.53,-6.4,-24.44,-6.4,1.44
+Chevron,international liquids,"crude, condensate and NGLs",spot,2.69,8.55,3.26,7.85,-7.51,-6.66,-6.37,-1.86,126.58,-6.66,2.69

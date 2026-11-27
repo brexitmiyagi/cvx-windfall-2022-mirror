@@ -1,0 +1,25 @@
+episode 2026; spot minus future, quarterly average: pre +1.16, shock +4.73
+       company                         series        steadiest  sd_spot  sd_spot_lag  sd_fut  sd_fut_lag  disc_spot_2025  disc_spot_2026  disc_fut_2025  disc_fut_2026  captured_pct
+ConocoPhillips                   Alaska crude             spot     1.91         6.18    3.38        5.70            2.41            2.31           3.58           7.00         96.15
+ConocoPhillips                    EMENA crude             spot     1.24         7.01    3.02        6.11           -0.42           -0.53           0.73           4.21         97.45
+ConocoPhillips             Asia Pacific crude             spot     3.06         5.60    4.02        5.41            1.71            1.13           2.87           5.87         84.05
+            BP                 Europe liquids             spot     4.73        11.90    5.13       10.69           -1.24            1.92          -0.07           6.65        188.63
+            BP          Rest of World liquids future lagged 1m     5.10         5.96    4.04        3.72           -0.44           -9.21           0.73          -4.49       -146.32
+ TotalEnergies average liquids (consolidated)           future     3.85         8.06    1.64        6.14           -2.83           -9.14          -1.67          -4.41        -77.01
+    ExxonMobil                   non-US crude           future     2.58         6.62    1.44        5.09           -6.69          -11.13          -5.53          -6.40        -24.44
+       Equinor             E&P Norway liquids             spot     2.51         9.67    3.90        8.91           -1.87            1.64          -0.71           6.32        197.24
+       Equinor      E&P International liquids           future     2.36         7.42    1.47        6.21           -7.45          -10.10          -6.28          -5.41         24.56
+       Chevron          international liquids             spot     2.69         8.55    3.26        7.85           -7.51           -6.66          -6.37          -1.86        126.58
+
+Q4 2026 benchmarks: spot 105.30, spot lagged 1m 111.00, future 97.68, future lagged 1m 101.41
+PRE-REGISTERED Q4 2026 REALISATIONS (steadiest benchmark + its 2026 average discount, range +/- 1 sd of that discount):
+  ConocoPhillips  Alaska crude                     spot             $107.60 (range $105.69 to $109.51)
+  ConocoPhillips  EMENA crude                      spot             $104.77 (range $103.53 to $106.01)
+  ConocoPhillips  Asia Pacific crude               spot             $106.42 (range $103.36 to $109.49)
+  BP              Europe liquids                   spot             $107.22 (range $102.48 to $111.95)
+  BP              Rest of World liquids            future lagged 1m $101.36 (range $97.64 to $105.09)
+  TotalEnergies   average liquids (consolidated)   future           $93.27 (range $91.63 to $94.91)
+  ExxonMobil      non-US crude                     future           $91.28 (range $89.84 to $92.72)
+  Equinor         E&P Norway liquids               spot             $106.93 (range $104.42 to $109.44)
+  Equinor         E&P International liquids        future           $92.27 (range $90.80 to $93.74)
+  Chevron         international liquids            spot             $98.64 (range $95.95 to $101.32)

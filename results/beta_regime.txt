@@ -1,0 +1,10 @@
+2015-12: 36m beta CVX 1.23, XOM 1.01, COP 1.02; corr CVX-SPY 0.68, CVX-Brent 0.42, SPY-Brent 0.37
+2018-12: 36m beta CVX 0.95, XOM 0.89, COP 1.18; corr CVX-SPY 0.56, CVX-Brent 0.35, SPY-Brent 0.25
+2020-12: 36m beta CVX 1.36, XOM 1.50, COP 1.86; corr CVX-SPY 0.77, CVX-Brent 0.53, SPY-Brent 0.62
+2022-12: 36m beta CVX 1.30, XOM 1.08, COP 1.43; corr CVX-SPY 0.68, CVX-Brent 0.50, SPY-Brent 0.47
+2024-12: 36m beta CVX 0.79, XOM 0.48, COP 0.48; corr CVX-SPY 0.47, CVX-Brent 0.47, SPY-Brent -0.07
+2025-12: 36m beta CVX 0.46, XOM 0.15, COP 0.25; corr CVX-SPY 0.26, CVX-Brent 0.46, SPY-Brent 0.01
+2026-10: 36m beta CVX -0.24, XOM -0.58, COP -0.59; corr CVX-SPY -0.11, CVX-Brent 0.50, SPY-Brent -0.33
+36m beta range for CVX: low -0.24 (2026-10), high 1.44 (2021-12)
+60 months to Oct 2026 on total-return closes: CVX beta 0.48, Blume-adjusted 0.65
+whole sample 2011-2026: CVX beta 0.94

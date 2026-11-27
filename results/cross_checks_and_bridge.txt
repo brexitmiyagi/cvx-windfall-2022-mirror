@@ -1,0 +1,38 @@
+BASE: fair value $186.55, 12-month target $207.64
+  2014: market cap / standardized measure 1.45x
+  2015: market cap / standardized measure 2.53x
+  2016: market cap / standardized measure 4.28x
+  2017: market cap / standardized measure 2.99x
+  2018: market cap / standardized measure 1.73x
+  2019: market cap / standardized measure 2.25x
+  2020: market cap / standardized measure 2.78x
+  2021: market cap / standardized measure 1.77x
+  2022: market cap / standardized measure 1.61x
+  2023: market cap / standardized measure 1.91x
+  2024: market cap / standardized measure 2.13x
+  2025: market cap / standardized measure 2.72x
+now: 3.71x (on the 2025 measure); 2014-2025 median 2.19x, range 1.45x to 4.28x
+value at the median multiple of the 2025 measure: $124.56 a share
+peer average yield 3.65%
+mid-cycle free cash yield at $70: Exxon 4.5%, ConocoPhillips 2.8%, Chevron 4.8% (my model, $19.8bn); Chevron at the peers' average yield: $275.98 a share
+three methods: DCF fair value $186.55, reserves multiple $124.56, mid-cycle peer yield $275.98; average $195.70
+Brent the Street's EPS needs at my cracks: 2027 $90.56, 2028 $84.15
+BRIDGE: my target $207.64; with the oil the Street's 2027-28 EPS needs (2027 +$6.98, 2028 on +$10.26) $266.16 (+$58.52), which is $24.53 above the Street's $241.63; that oil at a 8.46% discount rate gives the Street's target
+or, at my 7.00%, the Street's target needs the whole curve $6.10 higher
+ curve_shift  r_6.28  r_7.00  r_7.68
+         -15  139.75  131.61  125.53
+         -10  165.31  155.58  148.31
+          -5  192.42  180.99  172.45
+           0  220.86  207.64  197.75
+           5  250.46  235.36  224.08
+          10  281.54  264.55  251.85
+          15  315.23  296.08  281.76
+each $1bn a year of capex moves the target about $8.55; +$5 on the crack path moves fair value $9.20
+TCO cash $1.5bn a year lost after 2033: $7.92 a share
+TCO cash $2.0bn a year lost after 2033: $10.56 a share
+Karachaganak award $2-4bn at Chevron's 18%: $0.18 to $0.37 a share
+Venezuela, all of it if the licence went (inside 2026 cash today): about $4.40 a share; growth not in my value: $4.22
+refining margins back to the 2025 average crack ($25.65) from 2027: fair value -10.27 a share
+HOLD needs the target up $0.41: curve +$0.08, or capex $0.05bn a year lower
+BUY needs the target up $21.51: curve +$3.94, or capex $2.52bn a year lower
+price levels: SELL above $210.54, BUY below $191.75

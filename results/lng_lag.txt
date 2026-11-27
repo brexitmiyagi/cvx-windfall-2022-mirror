@@ -1,0 +1,16 @@
+lag 0 months: realisation = 4.23 + 0.0403 x Brent, r2 0.23, rms miss $0.70/mcf
+lag 1 months: realisation = 5.20 + 0.0290 x Brent, r2 0.15, rms miss $0.74/mcf
+lag 2 months: realisation = 3.17 + 0.0544 x Brent, r2 0.37, rms miss $0.64/mcf
+lag 3 months: realisation = 2.17 + 0.0668 x Brent, r2 0.64, rms miss $0.48/mcf
+lag 4 months: realisation = 3.45 + 0.0507 x Brent, r2 0.55, rms miss $0.54/mcf
+lag 5 months: realisation = 3.46 + 0.0505 x Brent, r2 0.39, rms miss $0.63/mcf
+lag 6 months: realisation = 5.07 + 0.0306 x Brent, r2 0.12, rms miss $0.75/mcf
+lag 7 months: realisation = 6.74 + 0.0099 x Brent, r2 0.02, rms miss $0.79/mcf
+lag 8 months: realisation = 6.87 + 0.0082 x Brent, r2 0.02, rms miss $0.80/mcf
+lag 9 months: realisation = 7.07 + 0.0058 x Brent, r2 0.01, rms miss $0.80/mcf
+best lag: 3 months (slope 0.0668, i.e. $0.67 per mcf for each $10 of Brent)
+leave-one-out rms miss at that lag: $0.60/mcf
+2026Q4: oil input $96.33, predicted realisation $8.60/mcf vs Q3 $9.44; at Q3 volume (5563 mmcf/d) that is $-427m of revenue vs Q3
+   same model with no lag at November oil ($95.04): $8.52/mcf, so the lag is worth $+44m of revenue in 2026Q4
+2027Q1: oil input $104.67, predicted realisation $9.16/mcf vs Q3 $9.44; at Q3 volume (5563 mmcf/d) that is $-139m of revenue vs Q3
+   same model with no lag at November oil ($95.04): $8.52/mcf, so the lag is worth $+322m of revenue in 2027Q1

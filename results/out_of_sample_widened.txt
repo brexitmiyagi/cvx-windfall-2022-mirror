@@ -1,0 +1,58 @@
+
+FIT ON 2021-22, FORECAST 2023Q1-2026Q3 BLIND (calm years included)
+  company         series                            w_fit steps  fitted     w=0     w=1
+  ConocoPhillips  Alaska crude                       1.19    11    2.39    3.46    2.48
+  ConocoPhillips  EMENA crude                        1.32    11    1.58    2.65    1.64
+  ConocoPhillips  Asia Pacific crude                 2.12    11    2.97    4.44    3.38
+  BP              Europe liquids                     0.68    11    6.05    5.84    6.22
+  BP              Rest of World liquids              0.80    11    4.79    4.94    4.81
+  TotalEnergies   average liquids (consolidated)     0.33    11    2.00    1.95    2.51
+  ExxonMobil      non-US crude                       0.64    11    2.42    2.71    2.45
+  Chevron         international liquids              0.23    10    2.31    2.50    2.15
+  Eni             E&P liquids                        0.31    11    2.16    2.55    1.60
+  Diebold-Mariano, squared error, fitted vs each benchmark (loss differences averaged across a company's lines per date):
+    ConocoPhillips  vs w=0: mean gain +7.24 $^2, t 1.28, p 0.230, fitted better on 8 of 11 dates
+    ConocoPhillips  vs w=1: mean gain +1.10 $^2, t 0.73, p 0.482, fitted better on 5 of 11 dates
+    BP              vs w=0: mean gain -0.53 $^2, t -0.37, p 0.717, fitted better on 5 of 11 dates
+    BP              vs w=1: mean gain +1.14 $^2, t 1.04, p 0.321, fitted better on 7 of 11 dates
+    TotalEnergies   vs w=0: mean gain -0.22 $^2, t -0.35, p 0.733, fitted better on 7 of 11 dates
+    TotalEnergies   vs w=1: mean gain +2.31 $^2, t 1.14, p 0.282, fitted better on 4 of 11 dates
+    ExxonMobil      vs w=0: mean gain +1.49 $^2, t 0.96, p 0.361, fitted better on 7 of 11 dates
+    ExxonMobil      vs w=1: mean gain +0.17 $^2, t 0.22, p 0.831, fitted better on 4 of 11 dates
+    Chevron         vs w=0: mean gain +0.93 $^2, t 2.00, p 0.077, fitted better on 7 of 10 dates
+    Chevron         vs w=1: mean gain -0.69 $^2, t -0.31, p 0.764, fitted better on 5 of 10 dates
+    Eni             vs w=0: mean gain +1.83 $^2, t 1.87, p 0.091, fitted better on 9 of 11 dates
+    Eni             vs w=1: mean gain -2.10 $^2, t -1.52, p 0.160, fitted better on 4 of 11 dates
+  Steps where the gap moved $2+ (9): fitted 3.97 | w=0 5.97 | w=1 4.94
+
+REVERSE: FIT ON 2023-26, FORECAST 2021-22
+  company         series                            w_fit steps  fitted     w=0     w=1
+  ConocoPhillips  Alaska crude                       1.37     5    3.84    2.81    3.30
+  ConocoPhillips  EMENA crude                        0.86     5    3.88    3.31    4.06
+  ConocoPhillips  Asia Pacific crude                 1.02     5    2.78    4.77    2.82
+  BP              Europe liquids                     1.36     5    3.71    5.02    3.86
+  BP              Rest of World liquids             -0.50     5    4.62    4.49    5.09
+  TotalEnergies   average liquids (consolidated)     0.07     5    2.23    2.29    2.44
+  ExxonMobil      non-US crude                       0.59     5    0.80    1.71    1.11
+  Chevron         international liquids              0.64     5    2.21    2.90    2.19
+  Eni             E&P liquids                        0.83     5    1.30    2.04    1.45
+  Diebold-Mariano, squared error, fitted vs each benchmark (loss differences averaged across a company's lines per date):
+    ConocoPhillips  vs w=0: mean gain +1.35 $^2, t 0.65, p 0.554, fitted better on 4 of 5 dates
+    ConocoPhillips  vs w=1: mean gain -0.74 $^2, t -0.97, p 0.387, fitted better on 2 of 5 dates
+    BP              vs w=0: mean gain +5.15 $^2, t 0.61, p 0.573, fitted better on 3 of 5 dates
+    BP              vs w=1: mean gain +2.83 $^2, t 0.40, p 0.709, fitted better on 4 of 5 dates
+    TotalEnergies   vs w=0: mean gain +0.29 $^2, t 1.79, p 0.148, fitted better on 4 of 5 dates
+    TotalEnergies   vs w=1: mean gain +1.00 $^2, t 0.27, p 0.797, fitted better on 3 of 5 dates
+    ExxonMobil      vs w=0: mean gain +2.30 $^2, t 1.35, p 0.248, fitted better on 4 of 5 dates
+    ExxonMobil      vs w=1: mean gain +0.59 $^2, t 0.66, p 0.544, fitted better on 4 of 5 dates
+    Chevron         vs w=0: mean gain +3.53 $^2, t 1.52, p 0.204, fitted better on 4 of 5 dates
+    Chevron         vs w=1: mean gain -0.07 $^2, t -0.11, p 0.915, fitted better on 3 of 5 dates
+    Eni             vs w=0: mean gain +2.46 $^2, t 1.39, p 0.237, fitted better on 4 of 5 dates
+    Eni             vs w=1: mean gain +0.41 $^2, t 0.82, p 0.460, fitted better on 3 of 5 dates
+  Steps where the gap moved $2+ (9): fitted 2.66 | w=0 4.47 | w=1 3.77
+
+POOLED ACROSS ALL LINES (loss differences averaged across lines per date)
+  fit 2021-22 -> 2023-26   all steps      vs w=0: 11 dates, mean gain +2.73 $^2, t 1.40, p 0.191, better on 8
+  fit 2021-22 -> 2023-26   all steps      vs w=1: 11 dates, mean gain +0.59 $^2, t 0.66, p 0.526, better on 4
+  fit 2023-26 -> 2021-22   all steps      vs w=0: 5 dates, mean gain +2.55 $^2, t 0.98, p 0.382, better on 2
+  fit 2023-26 -> 2021-22   all steps      vs w=1: 5 dates, mean gain +0.60 $^2, t 0.31, p 0.769, better on 3

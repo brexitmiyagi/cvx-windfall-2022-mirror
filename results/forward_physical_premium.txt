@@ -1,0 +1,15 @@
+Dated swap minus ICE calendar swap, $/bbl (forward Dated-over-front-month premium):
+trade_date      2026-11-19  2026-11-20  2026-11-23  2026-11-24  2026-11-25
+contract_month                                                            
+NOV 26                0.56        0.35        0.19        0.05        0.37
+DEC 26                4.11        4.09        4.00        4.44        6.65
+JAN 27                3.26        3.22        3.26        3.25        4.33
+FEB 27                2.78        2.74        2.72        2.66        3.28
+MAR 27                2.37        2.35        2.40        2.15        2.60
+APR 27                2.12        1.92        2.05        1.85        2.10
+MAY 27                1.92        1.81        1.90        1.70        1.78
+
+Q4 2026 benchmarks from October actuals (EIA Dated $123.93, ICE front month $108.10) and the 2026-11-25 swaps:
+  Dated 105.30, front month 97.68, front month lagged one month 101.41; Q4 spot-future gap +7.62
+
+November 2026: EIA Brent spot average $95.04 (through 2026-11-24) vs CME Dated swap $94.91 (25 Nov settlement): difference $0.13

@@ -1,0 +1,2 @@
+days actual 39, assumed 25; Q4 Brent 103.70, NY 2-1-1 53.11
+Q4 adjusted earnings ex-timing $10317m -> EPS $5.28; 1 sd range $4.99 to $5.57

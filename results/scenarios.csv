@@ -1,0 +1,5 @@
+scenario,probability,brent_2028,fair_value,dcf_one_year_out,yield_2028,target_12m,return_with_dividend_pct
+"Bear: Brent flat $60, crack $28",0.2,60.0,111.29,113.01,120.89,116.95,-41.2
+Base: the strip,0.4,73.89,168.16,164.91,209.6,187.25,-7.9
+Plan: strip plus Chevron delivering its >10% growth,0.2,73.89,206.46,205.43,234.09,219.76,7.6
+"Bull: Brent flat $85, crack $40",0.2,85.0,256.1,259.68,281.99,270.83,31.8

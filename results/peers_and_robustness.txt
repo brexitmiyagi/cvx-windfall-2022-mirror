@@ -1,0 +1,12 @@
+Price / annualised 9M free cash flow per share
+CVX: FCF/share annualised 2022 $19.97, 2026 $19.37 (-3.0%); on Jan-Sep average prices 7.7x -> 9.7x (+27%); on 30 Sep closes 7.2x -> 10.5x; on 25 Nov 10.9x
+XOM: FCF/share annualised 2022 $15.07, 2026 $12.33 (-18.2%); on Jan-Sep average prices 5.7x -> 12.2x (+113%); on 30 Sep closes 5.8x -> 13.2x; on 25 Nov 12.8x
+XOM 9M 2022: payout 36.6% of CFFO, capex $12.62bn
+XOM 9M 2026: payout 48.4% of CFFO, capex $20.18bn
+2022 buyer at the average $158.94 ($308.4bn) got 2023 FCF of $19.78bn: 6.4% yield
+
+Price / annualised 9M operating cash flow per share (Jan-Sep average prices; 25 Nov close)
+CVX: CFFO/share $25.58 -> $27.92; 6.01x -> 6.75x (+12%); 25 Nov 7.55x
+XOM: CFFO/share $19.16 -> $18.93; 4.51x -> 7.96x (+76%); 25 Nov 8.35x
+(same January-September window both years, so seasonality is the same on both sides of the ratio)
+10y up 1.46 points Sep-22 to Sep-26: at r-g 5.90% the fair multiple is 16.9x; 1.46 points lower it would be 22.5x, so rates alone justify a 25% lower multiple today

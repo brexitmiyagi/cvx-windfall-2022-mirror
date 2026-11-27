@@ -1,0 +1,11 @@
+company,series,quarters,dated_weight,ci95,df,w_e22,ci_e22,w_e26,ci_e26
+ConocoPhillips,Asia Pacific crude,12,1.723,0.771,9,2.123,0.646,1.114,1.804
+Equinor,E&P Norway liquids,6,1.311,1.418,4,,,1.311,1.418
+ConocoPhillips,EMENA crude,12,1.264,0.628,9,1.317,1.374,1.184,0.689
+ConocoPhillips,Alaska crude,12,1.198,0.646,9,1.193,1.25,1.206,1.092
+BP,Europe liquids,12,0.749,1.172,9,0.68,1.607,0.855,2.79
+ExxonMobil,non-US crude,12,0.417,0.376,9,0.635,0.307,0.084,0.843
+BP,Rest of World liquids,12,0.33,1.227,9,0.799,1.957,-0.382,2.325
+Chevron,international liquids,12,0.264,0.627,8,0.234,0.832,0.328,1.924
+Equinor,E&P International liquids,6,0.189,0.827,4,,,0.189,0.827
+TotalEnergies,average liquids (consolidated),12,-0.035,0.494,9,0.334,0.738,-0.597,0.503

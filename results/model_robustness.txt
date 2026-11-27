@@ -1,0 +1,11 @@
+1) fit on 2023-25 only: $356m/yr per $1 Brent, $390m per $1 crack
+   2026Q1 actual ex-timing $5733m, predicted $5622m, miss -2%
+   2026Q2 actual ex-timing $10437m, predicted $8901m, miss -15%
+   2026Q3 actual ex-timing $11941m, predicted $10345m, miss -13%
+2) full fit with NY 2-1-1: $460m per $1 Brent, $439m per $1 crack, r2 0.96
+2) full fit with Gulf Coast 2-1-1: $529m per $1 Brent, $355m per $1 crack, r2 0.95
+3) leave-one-out: mean absolute miss $462m a quarter, worst $1760m
+   2028 EPS at the strip with the Gulf fit (Gulf crack = NY less 2.94 avg gap): $10.56
+note: the Q2 2026 release text said about $1.4bn of favourable timing; the Q3 release table shows $1,540m for Q2, which I use
+   2027 EPS at the strip, 2023-25-only fit: $13.40 (full fit: see earnings_model.py)
+   2028 EPS at the strip, 2023-25-only fit: $9.93 (full fit: see earnings_model.py)

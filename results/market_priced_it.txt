@@ -1,0 +1,15 @@
+43 weekly observations, 2026-01-09 to 2026-11-20; weekly change in the spot-future gap: sd $6.42
+Dated-linked minus futures-linked weekly return = -0.0002 + 0.0001 x change in gap ($) + 0.058 x oil return + -0.077 x SPY return
+  per $1 of gap: +0.01% a week (t = 0.28); per $10: +0.11%
+each stock on the gap change, controlling for the oil move and SPY (per $1 of gap, % a week, t-stat):
+  CVX   -0.007% (t -0.10)
+  COP   -0.012% (t -0.14)
+  BP    +0.131% (t 1.57)
+  XOM   +0.016% (t 0.18)
+  TTE   +0.037% (t 0.42)
+  SHEL  +0.069% (t 0.86)
+cash at stake: a $1 premium held for a year is about 0.09% of Chevron's market cap before tax
+
+(a) weekly, gap averaged over the week (sd of weekly change $5.59, 42 weeks): -0.055% per $1 (t -1.18), 95% interval -0.15% to +0.04%
+(b) monthly (10 months): +0.089% per $1 of monthly-average gap (t 0.52), 95% interval -0.35% to +0.53%
+low power: with this little data the test can only rule out large effects, not small ones

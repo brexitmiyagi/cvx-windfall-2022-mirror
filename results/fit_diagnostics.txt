@@ -1,0 +1,32 @@
+1) FAIR VALUE GAP BY COEFFICIENT (fair value is linear in the coefficients, so this adds up exactly)
+  constant     spot -8.4385, futures -9.0665 -> -22.72 a share
+  Brent slope  spot +0.1928, futures +0.1999 -> +18.10 a share
+  crack slope  spot +0.0557, futures +0.0646 -> +9.18 a share
+  post-Hess    spot +2.5280, futures +2.8035 -> +9.96 a share
+  total +14.53 (spot $186.55, futures $201.08)
+  2027 quarterly cash at the strip: spot fit $12.70bn, futures fit $13.34bn
+  2030 quarterly cash at the strip: spot fit $9.16bn, futures fit $9.57bn
+
+2) OUT OF SAMPLE: fit on 2023Q1-2025Q4, predict 2026Q1-Q3 operating cash before working capital ($bn)
+  EIA spot            predicted 11.3, 13.9, 15.2 vs actual 7.1, 19.7, 16.6; errors -4.2, +5.8, +1.4; root mean square 4.22, total miss +3.0
+  front-month future  predicted 11.0, 13.2, 14.7 vs actual 7.1, 19.7, 16.6; errors -3.9, +6.5, +1.9; root mean square 4.50, total miss +4.4
+
+3) BOOTSTRAP OF THE SPOT FIT (residuals resampled 1,000 times, refitted, revalued at 7.0%)
+  fair value: median $190.42, 90% range $110.67 to $247.83
+  12-month target: median $214.74, 90% range $149.80 to $267.09
+  from the 27 Nov close $213.60: SELL (return under 2%) in 46% of resamples, HOLD 25%, BUY 29%
+
+4) US LIQUIDS: realisation minus WTI spot and minus the WTI front-month future ($/bbl)
+  2023Q1: realised 59.06, WTI spot 75.93, WTI future 76.43 -> vs spot -16.87, vs future -17.37
+  2023Q2: realised 56.29, WTI spot 73.40, WTI future 73.83 -> vs spot -17.11, vs future -17.54
+  2023Q3: realised 62.42, WTI spot 82.28, WTI future 81.34 -> vs spot -19.86, vs future -18.92
+  2024Q1: realised 57.37, WTI spot 77.50, WTI future 76.70 -> vs spot -20.13, vs future -19.33
+  2024Q2: realised 59.85, WTI spot 81.79, WTI future 80.48 -> vs spot -21.94, vs future -20.63
+  2024Q3: realised 54.86, WTI spot 76.40, WTI future 75.01 -> vs spot -21.54, vs future -20.15
+  2025Q1: realised 55.26, WTI spot 71.78, WTI future 71.38 -> vs spot -16.52, vs future -16.12
+  2025Q2: realised 47.77, WTI spot 64.69, WTI future 63.57 -> vs spot -16.92, vs future -15.80
+  2025Q3: realised 48.12, WTI spot 65.79, WTI future 64.78 -> vs spot -17.67, vs future -16.66
+  2026Q1: realised 51.94, WTI spot 72.74, WTI future 71.98 -> vs spot -20.80, vs future -20.04
+  2026Q2: realised 70.80, WTI spot 95.11, WTI future 92.43 -> vs spot -24.31, vs future -21.63
+  2026Q3: realised 62.72, WTI spot 87.12, WTI future 85.56 -> vs spot -24.40, vs future -22.84
+  2023-2025 mean: vs spot -18.73 (sd 2.14), vs future -18.06 (sd 1.76); 2026: vs spot -23.17, vs future -21.50; 2026 WTI spot-future gap +1.66

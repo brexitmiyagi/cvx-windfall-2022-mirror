@@ -1,0 +1,23 @@
+upstream earnings = -5.73 + 0.695 x revenue -2.90 post-Hess ($bn a quarter), 12 quarters
+downstream earnings before timing = -1.88 + 0.0400 x NY crack + 0.0664 x Gulf Coast crack ($bn a quarter), r2 0.96
+corporate and other: -0.57 a quarter (2025-2026 average)
+DD&A: $24.2bn a year (9M 2026 $18.162bn annualised, SEC XBRL)
+check, 9M 2026: adjusted earnings $25.1bn + DD&A $18.2bn = $43.3bn vs operating cash before working capital $43.4bn
+
+free cash at the strip, bottom-up vs the regression:
+  2027: Brent $83.58, crack $44.75 -> upstream revenue $79.1bn, upstream $20.5bn, downstream $10.7bn, other $-2.3bn, earnings $29.0bn, +DD&A -capex $4.2bn = free cash $33.2bn (regression: $31.8bn)
+  2028: Brent $73.89, crack $35.25 -> upstream revenue $70.9bn, upstream $14.8bn, downstream $6.7bn, other $-2.3bn, earnings $19.2bn, +DD&A -capex $5.6bn = free cash $24.8bn (regression: $24.3bn)
+  2029: Brent $71.06, crack $32.00 -> upstream revenue $69.5bn, upstream $13.8bn, downstream $5.3bn, other $-2.3bn, earnings $16.9bn, +DD&A -capex $6.1bn = free cash $22.9bn (regression: $22.5bn)
+  2030: Brent $69.50, crack $30.00 -> upstream revenue $69.4bn, upstream $13.8bn, downstream $4.5bn, other $-2.3bn, earnings $16.0bn, +DD&A -capex $6.3bn = free cash $22.3bn (regression: $21.9bn)
+
+BOTTOM-UP at 7.0%: fair value $190.78, 12-month target $212.04, return from $213.60 +2.6%
+  at 6.26%: fair value $216.68, target $225.94
+  at 7.68%: fair value $172.00, target $201.97
+regression (spot fit) at 7.0%: fair value $186.55, target $207.64
+
+BOOTSTRAP of the bottom-up build (1,000 runs): fair value 90% range $165.36 to $214.01; target median $213.45, 90% range $194.23 to $233.97
+  from $213.60: return below 0 in 30% of runs; SELL band (under 2%) 41%, HOLD 52%, BUY 7%
+
+TRIGGERS (bottom-up, 7.0%): $1 on the whole curve moves the target $5.06, $1bn a year of capex $7.81
+  SELL if the target falls $16.24 (curve -$3.21, or capex +$2.08bn a year), or the price rises above $230.70
+  BUY if the target rises $20.07 (curve +$3.97, or capex -$2.57bn a year), or the price falls below $195.68

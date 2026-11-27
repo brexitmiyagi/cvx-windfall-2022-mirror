@@ -1,0 +1,4 @@
+bucket,probability
+bear (under $62.50),0.352
+middle ($62.50 to $80),0.2941
+bull (over $80),0.3539

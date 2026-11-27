@@ -1,0 +1,7 @@
+Chevron Q3 2026 international crude ~862 kbd; Merey vs EIA Brent spot in September -20.41
+  Venezuela low case: 27 kbd averaged over Q3 at -12.25 vs Dated -> -0.13 on Chevron's Q3 average
+  Venezuela high case: 48 kbd averaged over Q3 at -20.41 vs Dated -> -0.69 on Chevron's Q3 average
+  Against a Chevron-specific Q3 shortfall of -2.35, Venezuela is roughly 10% to 35% of it on these bounds.
+PZ fully curtailed, PZ crude at -10 vs Dated: lifts the ex-Tengiz average by about +0.92
+PZ fully curtailed, PZ crude at -15 vs Dated: lifts the ex-Tengiz average by about +1.54
+Against the first half's ex-Tengiz $3 to $5 above Dated, the PZ explains at most about $1 to $1.50.

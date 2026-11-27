@@ -1,0 +1,10 @@
+  ConocoPhillips  Alaska crude                     not reported yet
+  ConocoPhillips  EMENA crude                      not reported yet
+  ConocoPhillips  Asia Pacific crude               not reported yet
+  BP              Europe liquids                   not reported yet
+  BP              Rest of World liquids            not reported yet
+  TotalEnergies   average liquids (consolidated)   not reported yet
+  ExxonMobil      non-US crude                     not reported yet
+  Equinor         E&P Norway liquids               not reported yet
+  Equinor         E&P International liquids        not reported yet
+  Chevron         international liquids            not reported yet

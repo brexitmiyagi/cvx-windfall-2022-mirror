@@ -1,0 +1,26 @@
+Chevron international crude, 12 quarters: RMS error by lag (months), slope on Dated
+   lag -1.0: RMS $4.44, slope 0.69
+   lag -0.5: RMS $2.91, slope 0.84
+   lag +0.0: RMS $1.74, slope 0.92
+   lag +0.5: RMS $3.65, slope 0.83
+   lag +1.0: RMS $5.74, slope 0.59
+   lag +2.0: RMS $7.08, slope 0.38
+   best fit: lag +0.0
+   lag +0.0: discount to Dated, 2024Q1-2025Q2 avg -7.14; 2026Q1 -0.09, Q2 -3.90, Q3 -8.04
+Exxon non-US crude, 12 quarters: RMS error by lag (months), slope on Dated
+   lag -1.0: RMS $3.83, slope 0.70
+   lag -0.5: RMS $2.25, slope 0.82
+   lag +0.0: RMS $1.80, slope 0.85
+   lag +0.5: RMS $4.01, slope 0.72
+   lag +1.0: RMS $5.84, slope 0.50
+   lag +2.0: RMS $7.05, slope 0.32
+   best fit: lag +0.0
+   lag +0.0: discount to Dated, 2024Q1-2025Q2 avg -7.70; 2026Q1 -10.23, Q2 -10.86, Q3 -12.30
+
+Residuals of the lag-0 fit ($/bbl; + = sold better than the fit predicts):
+  Chevron (intercept -1.62, slope 0.92, Hess step +4.29): 2023Q1 -2.33, 2023Q2 -0.46, 2023Q3 +0.30, 2024Q1 -0.23, 2024Q2 +1.07, 2024Q3 +0.74, 2025Q1 +1.45, 2025Q2 -0.55, 2025Q3 -1.49, 2026Q1 +3.41, 2026Q2 +1.38, 2026Q3 -3.30
+  Exxon (intercept 3.50, slope 0.85): 2023Q1 -4.32, 2023Q2 +0.25, 2023Q3 +0.58, 2024Q1 -1.80, 2024Q2 +2.41, 2024Q3 +1.95, 2025Q1 +0.41, 2025Q2 +0.91, 2025Q3 +0.67, 2026Q1 -1.45, 2026Q2 +1.45, 2026Q3 -1.06
+
+Fit on 2023-2025 only (lag 0), predict 2026:
+  Chevron: 2026Q1 actual 80.12 vs predicted 75.44 (+4.68), 2026Q2 actual 99.38 vs predicted 97.18 (+2.20), 2026Q3 actual 88.29 vs predicted 90.64 (-2.35)
+  Exxon: 2026Q1 actual 69.98 vs predicted 71.48 (-1.50), 2026Q2 actual 92.42 vs predicted 90.03 (+2.39), 2026Q3 actual 84.03 vs predicted 84.45 (-0.42)
