@@ -1,0 +1,110 @@
+{
+ "author": "Sameer Shahzad",
+ "chevron_q4_adjusted_eps": {
+  "consensus_analysts": 20,
+  "consensus_at_registration": 5.65,
+  "forecast": 5.28,
+  "range68_high": 5.57,
+  "range68_low": 4.99
+ },
+ "inputs": {
+  "basis": "October 2026 actuals plus CME swaps settled 25 November 2026",
+  "q4_front_month": 97.68,
+  "q4_spot_minus_front_month": 7.62
+ },
+ "lines": [
+  {
+   "company": "ConocoPhillips",
+   "dated_weight": 1.198,
+   "forecast": 108.62,
+   "level_vs_front_month": 1.811,
+   "range68_high": 111.67,
+   "range68_low": 105.56,
+   "series": "Alaska crude"
+  },
+  {
+   "company": "ConocoPhillips",
+   "dated_weight": 1.264,
+   "forecast": 106.06,
+   "level_vs_front_month": -1.252,
+   "range68_high": 109.03,
+   "range68_low": 103.09,
+   "series": "EMENA crude"
+  },
+  {
+   "company": "ConocoPhillips",
+   "dated_weight": 1.723,
+   "forecast": 110.04,
+   "level_vs_front_month": -0.769,
+   "range68_high": 113.68,
+   "range68_low": 106.4,
+   "series": "Asia Pacific crude"
+  },
+  {
+   "company": "BP",
+   "dated_weight": 0.749,
+   "forecast": 104.47,
+   "level_vs_front_month": 1.083,
+   "range68_high": 110.01,
+   "range68_low": 98.93,
+   "series": "Europe liquids"
+  },
+  {
+   "company": "BP",
+   "dated_weight": 0.33,
+   "forecast": 97.34,
+   "level_vs_front_month": -2.855,
+   "range68_high": 103.14,
+   "range68_low": 91.55,
+   "series": "Rest of World liquids"
+  },
+  {
+   "company": "TotalEnergies",
+   "dated_weight": -0.035,
+   "forecast": 94.48,
+   "level_vs_front_month": -2.933,
+   "range68_high": 96.81,
+   "range68_low": 92.14,
+   "series": "average liquids (consolidated)"
+  },
+  {
+   "company": "ExxonMobil",
+   "dated_weight": 0.417,
+   "forecast": 93.66,
+   "level_vs_front_month": -7.198,
+   "range68_high": 95.44,
+   "range68_low": 91.89,
+   "series": "non-US crude"
+  },
+  {
+   "company": "Equinor",
+   "dated_weight": 1.311,
+   "forecast": 106.6,
+   "level_vs_front_month": -1.07,
+   "range68_high": 110.86,
+   "range68_low": 102.34,
+   "series": "E&P Norway liquids"
+  },
+  {
+   "company": "Equinor",
+   "dated_weight": 0.189,
+   "forecast": 92.72,
+   "level_vs_front_month": -6.4,
+   "range68_high": 95.21,
+   "range68_low": 90.24,
+   "series": "E&P International liquids"
+  },
+  {
+   "company": "Chevron",
+   "dated_weight": 0.264,
+   "forecast": 96.07,
+   "level_vs_front_month": -3.622,
+   "range68_high": 98.82,
+   "range68_low": 93.32,
+   "series": "international liquids"
+  }
+ ],
+ "method": "realised = front month + level (2025-26 intercept, Chevron post-Hess) + Dated weight x (EIA Brent spot - front month)",
+ "scoring": "Point error vs the reported Q4 figure; hit if inside the 68% range (expect about 7 of 10). Also re-scored with the actual Q4 front month and gap, which separates the oil-price miss from the model miss.",
+ "title": "Q4 2026 realised liquids prices, pre-registered"
+}
